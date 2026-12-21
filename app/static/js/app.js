@@ -49,7 +49,7 @@ function markiereNav() {
 function meta() {
   $('#meta').innerHTML = `
     <span class="status-dot status-dot--${status.basex ? 'on' : 'off'}" title="XPath/XQuery-Prozessor">BaseX</span>
-    <span class="status-dot status-dot--${status.oracle ? 'on' : 'off'}" title="${status.oracle ? 'Oracle verbunden' : 'Oracle aus: ./oracle.sh start'}">Oracle</span>`;
+    <span class="status-dot status-dot--${status.oracle ? 'on' : 'off'}" title="${status.oracle ? 'Oracle verbunden' : 'Oracle aus: ./oracle.sh start bzw. .\\oracle.ps1 start'}">Oracle</span>`;
 }
 
 async function route() {
@@ -75,7 +75,7 @@ async function route() {
     }
   } catch (e) {
     console.error(e);
-    main.innerHTML = `<h1>Fehler</h1><div class="notice notice--warn"><p>${esc(e.message)}</p><p>Läuft der Server noch? Starte ihn mit <code>./lernen.sh</code>.</p></div>`;
+    main.innerHTML = `<h1>Fehler</h1><div class="notice notice--warn"><p>${esc(e.message)}</p><p>Läuft der Server noch? Starte ihn mit <code>./lernen.sh</code> (Windows: <code>lernen.bat</code>).</p></div>`;
   }
   $$('details.nav-narrow').forEach((d) => { d.open = false; });
   if (!location.hash.includes('#/lernen') || !history.state) window.scrollTo(0, 0);

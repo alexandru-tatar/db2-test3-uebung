@@ -515,7 +515,7 @@ ${ueben(['upd-1', 'upd-2', 'upd-3', 'upd-4', 'upd-5', 'upd-6'])}
     id: 'sqlx', nr: 6, titel: 'SQLX (SQL/XML)', kurz: 'XMLElement, XMLAttributes, XMLForest, XMLAgg',
     html: `
 <p class="lead"><b>SQLX</b> (SQL/XML) erzeugt XML aus <b>relationalen</b> Daten, also Tabellen → XML. Die Funktionen werden direkt in der SELECT-Liste verwendet.</p>
-${tipp('SQLX läuft nur mit Oracle. Startest du die Datenbank mit <code>./oracle.sh start</code>, führt die Lernumgebung SQLX aus und prüft es. Ohne Oracle vergleichst du deine Lösung selbst mit der Musterlösung.')}
+${tipp('SQLX läuft nur mit Oracle. Startest du die Datenbank mit <code>./oracle.sh start</code> (Windows: <code>.\\oracle.ps1 start</code>), führt die Lernumgebung SQLX aus und prüft es. Ohne Oracle vergleichst du deine Lösung selbst mit der Musterlösung.')}
 
 <h2>Die Bausteine</h2>
 <table>

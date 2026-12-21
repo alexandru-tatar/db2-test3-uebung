@@ -35,8 +35,50 @@ AUFGABEN_DATEI = STATIC / "content" / "aufgaben.json"
 PORT = int(os.environ.get("PORT", "8765"))
 TOKEN = secrets.token_hex(16)
 TIMEOUT = 20
-BASEX = shutil.which("basex") or "/opt/homebrew/bin/basex"
-XMLLINT = shutil.which("xmllint") or "/usr/bin/xmllint"
+WINDOWS = os.name == "nt"
+
+
+def basex_jar():
+    """BaseX.jar suchen (Windows: basex.bat nicht mit Code-Argumenten aufrufen, cmd.exe zerlegt < > | \")."""
+    kandidaten = []
+    if os.environ.get("BASEX_HOME"):
+        kandidaten.append(Path(os.environ["BASEX_HOME"]))
+    bat = shutil.which("basex")
+    if bat:
+        kandidaten.append(Path(bat).resolve().parent.parent)
+    for basis in (os.environ.get("ProgramFiles"), os.environ.get("ProgramFiles(x86)"), os.environ.get("LOCALAPPDATA")):
+        if basis:
+            kandidaten.append(Path(basis) / "BaseX")
+    for k in kandidaten:
+        for d in (k, k / "libexec"):
+            if (d / "BaseX.jar").exists():
+                return d
+    return None
+
+
+def java_bin():
+    if os.environ.get("JAVA_HOME"):
+        j = Path(os.environ["JAVA_HOME"]) / "bin" / ("java.exe" if WINDOWS else "java")
+        if j.exists():
+            return str(j)
+    return shutil.which("java")
+
+
+def basex_befehl():
+    """Kommando-Präfix für BaseX. Windows (oder DB2_BASEX_JAVA=1): direkt über Java."""
+    if WINDOWS or os.environ.get("DB2_BASEX_JAVA"):
+        home, java = basex_jar(), java_bin()
+        if home and java:
+            cp = os.pathsep.join([str(home / "BaseX.jar"), str(home / "lib" / "*")])
+            return [java, "-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-Dstderr.encoding=UTF-8",
+                    "-cp", cp, "org.basex.BaseX"]
+        return None
+    exe = shutil.which("basex") or "/opt/homebrew/bin/basex"
+    return [exe] if Path(exe).exists() else None
+
+
+BASEX_CMD = basex_befehl()
+XMLLINT = None if os.environ.get("DB2_OHNE_XMLLINT") else shutil.which("xmllint")
 
 ORACLE = {
     "user": os.environ.get("ORA_USER", "db2"),
@@ -94,7 +136,8 @@ def basex(args, cwd=None):
     t0 = time.time()
     try:
         p = subprocess.run(
-            [BASEX, *args], cwd=cwd or DATEN, capture_output=True, text=True, timeout=TIMEOUT
+            [*BASEX_CMD, *args], cwd=cwd or DATEN, capture_output=True,
+            text=True, encoding="utf-8", errors="replace", timeout=TIMEOUT
         )
     except subprocess.TimeoutExpired:
         return {"ok": False, "ausgabe": "", "fehler": f"Abbruch nach {TIMEOUT} s (Endlosschleife?)", "ms": TIMEOUT * 1000}
@@ -285,22 +328,43 @@ def pruefe_update(a, code):
 
 # ---------------------------------------------------------------- DTD
 
+DTD_QUERY = (
+    "declare variable $d external; declare variable $x external; "
+    "string-join(validate:dtd-info($x, $d), '&#10;')"
+)
+
+
 def dtd_validieren(dtd, xml):
     with tempfile.TemporaryDirectory(prefix="db2-dtd-") as tmp:
         d, x = Path(tmp) / "loesung.dtd", Path(tmp) / "dokument.xml"
         d.write_text(dtd, "utf-8")
         x.write_text(xml, "utf-8")
-        p = subprocess.run([XMLLINT, "--noout", "--dtdvalid", str(d), str(x)],
-                           capture_output=True, text=True, timeout=TIMEOUT)
-        msg = p.stderr.replace(str(d), "DTD").replace(str(x), "Dokument").strip()
-        return p.returncode == 0, msg
+        if XMLLINT:
+            p = subprocess.run([XMLLINT, "--noout", "--dtdvalid", str(d), str(x)],
+                               capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=TIMEOUT)
+            msg = p.stderr.replace(str(d), "DTD").replace(str(x), "Dokument").strip()
+            return p.returncode == 0, msg
+        # Ohne xmllint (Windows): BaseX validiert mit dem Java-Parser.
+        r = basex(["-bd=" + str(d), "-bx=" + str(x), "-q", DTD_QUERY], cwd=tmp)
+        msg = (r["ausgabe"] if r["ok"] else r["fehler"]).strip()
+        msg = msg.replace(d.as_uri(), "DTD").replace(x.as_uri(), "Dokument").replace(str(d), "DTD").replace(str(x), "Dokument")
+        msg = re.sub(r"\bDTD, (\d+):(\d+):", r"DTD Zeile \1, Spalte \2:", msg)
+        msg = re.sub(r"file:\S*?, \d+:\d+:", "Dokument:", msg)
+        msg = "\n".join(dict.fromkeys(z for z in msg.splitlines() if z.strip()))
+        return r["ok"] and msg == "", msg
 
 
 def dtd_syntax_ok(dtd):
     ok, msg = dtd_validieren(dtd, "<__x__/>")
-    # Ein syntaktisch korrekte DTD fuehrt hier nur zu "No declaration for element __x__".
-    if "Could not parse DTD" in msg or "parser error" in msg:
-        return False, msg
+    # Eine syntaktisch korrekte DTD fuehrt hier nur zu "No declaration for element __x__"
+    # (xmllint) bzw. 'Element type "__x__" must be declared' (BaseX/Xerces).
+    if XMLLINT:
+        if "Could not parse DTD" in msg or "parser error" in msg:
+            return False, msg
+        return True, ""
+    rest = [z for z in msg.splitlines() if z.strip() and "__x__" not in z]
+    if rest:
+        return False, "\n".join(rest)
     return True, ""
 
 
@@ -332,7 +396,7 @@ def oracle_verbindung():
     try:
         import oracledb  # noqa: WPS433
     except ImportError:
-        return None, "python-oracledb ist nicht installiert (./oracle.sh start richtet alles ein)."
+        return None, "python-oracledb ist nicht installiert (./oracle.sh start bzw. .\\oracle.ps1 start richtet alles ein)."
     try:
         return oracledb.connect(**ORACLE, tcp_connect_timeout=3), ""
     except Exception as e:  # noqa: BLE001
@@ -495,7 +559,7 @@ class Handler(BaseHTTPRequestHandler):
             con, err = oracle_verbindung()
             if con:
                 con.close()
-            return self.senden(200, {"basex": bool(shutil.which("basex") or Path(BASEX).exists()),
+            return self.senden(200, {"basex": BASEX_CMD is not None,
                                      "oracle": bool(con), "oracle_info": err})
         if pfad.startswith("/api/loesung/"):
             a = lade_aufgaben().get(pfad.rsplit("/", 1)[1])
@@ -582,8 +646,13 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    if not Path(BASEX).exists():
+    if BASEX_CMD is None:
+        if WINDOWS:
+            sys.exit("BaseX oder Java nicht gefunden. Siehe README: Java (Temurin 21) und BaseX installieren,\n"
+                     "oder BASEX_HOME auf den BaseX-Ordner setzen (der Ordner mit BaseX.jar).")
         sys.exit("BaseX fehlt: brew install basex")
+    if not XMLLINT:
+        print("Hinweis: xmllint nicht gefunden, DTD-Prüfung läuft über BaseX.")
     srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     url = f"http://localhost:{PORT}/"
     print(f"DB2 Lernumgebung läuft: {url}  (Strg+C beendet)")

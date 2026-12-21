@@ -230,7 +230,7 @@ export async function seiteAufgabe(main, id, status) {
       <div class="hints" id="hints"></div>
       ${a.daten ? '<h4>Daten</h4><div id="daten"></div>' : ''}
       ${a.tabellen ? `<h4>Tabellen</h4>${codeBlock(a.tabellen, 'sql')}` : ''}
-      ${ohneOracle ? `<div class="notice notice--warn"><p><b>Oracle läuft nicht.</b> Du kannst die Lösung schreiben und dann mit der Musterlösung vergleichen. Zum Ausführen: <code>./oracle.sh start</code> im Projektordner, danach die Lernumgebung neu starten.</p></div>` : ''}
+      ${ohneOracle ? `<div class="notice notice--warn"><p><b>Oracle läuft nicht.</b> Du kannst die Lösung schreiben und dann mit der Musterlösung vergleichen. Zum Ausführen: <code>./oracle.sh start</code> (Windows: <code>.\\oracle.ps1 start</code>) im Projektordner, danach die Lernumgebung neu starten.</p></div>` : ''}
     </div>
     <div class="panel">
       <h4><label for="ed-ta">Deine Lösung</label></h4>
@@ -615,7 +615,7 @@ export async function seiteSpielwiese(main, status) {
       xquery: '<p class="small muted">Öffne Dokumente mit <code>doc("datei.xml")</code>. Rechts siehst du die gewählte Datei.</p>',
       update: '<p class="small muted">Das Update läuft auf einer Kopie. Danach wird die gewählte Datei angezeigt.</p>',
       dtd: '<p class="small muted">Die DTD wird gegen das XML-Dokument geprüft.</p>',
-      sqlx: status.oracle ? '<p class="small muted">Läuft gegen Oracle (Schema db2).</p>' : '<div class="notice notice--warn"><p>Oracle läuft nicht. Starte es mit <code>./oracle.sh start</code>.</p></div>',
+      sqlx: status.oracle ? '<p class="small muted">Läuft gegen Oracle (Schema db2).</p>' : '<div class="notice notice--warn"><p>Oracle läuft nicht. Starte es mit <code>./oracle.sh start</code> (Windows: <code>.\\oracle.ps1 start</code>).</p></div>',
     }[zs.lang];
     if (zs.lang === 'dtd') {
       $('#dtdxml', main).innerHTML = '<h4 style="margin-top:var(--s-4)"><label for="sw-xml">XML-Dokument zum Prüfen</label></h4><div id="xmled"></div>';
