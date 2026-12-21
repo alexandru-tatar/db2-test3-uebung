@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Anhang A aus ss16-test3a. FRA, ORY, CDG und die 2 Fluege sind original
+     (inkl. Tippfehler "enternung" bei Orly - der ist auch im Original!).
+     Restliche Flughaefen/Fluege sind ergaenzte Uebungsdaten. -->
+<flugplan>
+  <flughafen iata-code="FRA">
+    <name>Frankfurt/Main</name>
+    <stadt entfernung="12">Frankfurt am Main</stadt>
+    <terminals>3</terminals>
+    <position laenge="8.570556" breite="50.033333" hoehe="100"/>
+    <passagiere jahr="2013">59313462</passagiere>
+    <passagiere jahr="2015">61317404</passagiere>
+  </flughafen>
+  <flughafen iata-code="ORY">
+    <name>Orly</name>
+    <stadt enternung="9">Paris</stadt>
+    <terminals>2</terminals>
+    <position laenge="2.359444" breite="48.725278" hoehe="89"/>
+  </flughafen>
+  <flughafen iata-code="CDG">
+    <name>Charles de Gaulle</name>
+    <stadt entfernung="26">Paris</stadt>
+    <terminals>3</terminals>
+    <position laenge="2.547778" breite="49.009722" hoehe="57"/>
+  </flughafen>
+  <!-- ab hier ergaenzt -->
+  <flughafen iata-code="MUC">
+    <name>Muenchen Franz Josef Strauss</name>
+    <stadt entfernung="28">Muenchen</stadt>
+    <terminals>2</terminals>
+    <position laenge="11.786111" breite="48.353889" hoehe="453"/>
+    <passagiere jahr="2015">40981522</passagiere>
+  </flughafen>
+  <flughafen iata-code="GIG">
+    <name>Rio de Janeiro-Galeao</name>
+    <stadt entfernung="20">Rio de Janeiro</stadt>
+    <terminals>2</terminals>
+    <position laenge="-43.250556" breite="-22.81" hoehe="9"/>
+  </flughafen>
+  <flughafen iata-code="SYD">
+    <name>Sydney Kingsford Smith</name>
+    <stadt entfernung="8">Sydney</stadt>
+    <terminals>3</terminals>
+    <position laenge="151.177222" breite="-33.946111" hoehe="6"/>
+  </flughafen>
+  <flughafen iata-code="JFK">
+    <name>John F. Kennedy</name>
+    <stadt entfernung="19">New York</stadt>
+    <terminals>6</terminals>
+    <position laenge="-73.778889" breite="40.639722" hoehe="4"/>
+    <passagiere jahr="2015">56827154</passagiere>
+  </flughafen>
+  <fluege>
+    <flug von="FRA" nach="ORY" flugnummer="LH123" tage="SA SO MO">
+      <start>9:10</start>
+      <landung>10:05</landung>
+    </flug>
+    <flug von="FRA" nach="GIG" flugnummer="LH2100" tage="MO DI MI DO FR">
+      <start>10:10</start>
+      <landung>18:05</landung>
+    </flug>
+    <flug von="MUC" nach="JFK" flugnummer="LH410" tage="MO MI FR">
+      <start>11:55</start>
+      <landung>14:45</landung>
+    </flug>
+    <flug von="CDG" nach="FRA" flugnummer="AF1018" tage="MO DI MI DO FR SA SO">
+      <start>7:00</start>
+      <landung>8:15</landung>
+    </flug>
+  </fluege>
+</flugplan>

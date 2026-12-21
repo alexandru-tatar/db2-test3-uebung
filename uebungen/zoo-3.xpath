@@ -1,0 +1,4 @@
+(: daten: zoo.xml :)
+(: Donnerstags frei :)
+
+//Pfleger[Frei/@tag="Do"]/text()

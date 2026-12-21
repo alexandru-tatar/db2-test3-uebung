@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Anhang A aus ss14-test3 (a/b/c), Dateiname im Test: hochschulmanagement.xml.
+     M-Bau Stockwerk 1+2 sind original, der Rest ist ergaenzte Uebungsdaten. -->
+<hochschule-karlsruhe>
+  <gebaeude>
+    <bezeichnung>M-Bau</bezeichnung>
+    <adresse>Moltkestrasse 30</adresse>
+    <geschoss stockwerk="1">
+      <raum>
+        <quadratmeter>44</quadratmeter>
+        <typ>Buero</typ>
+        <arbeitsplaetze>2</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>20</quadratmeter>
+        <typ>Sekretariat</typ>
+        <arbeitsplaetze>2</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>18</quadratmeter>
+        <typ>Poolraum</typ>
+        <arbeitsplaetze>24</arbeitsplaetze>
+      </raum>
+    </geschoss>
+    <geschoss stockwerk="2">
+      <raum>
+        <quadratmeter>22</quadratmeter>
+        <typ>Konferenzraum</typ>
+        <arbeitsplaetze/>
+      </raum>
+      <raum>
+        <quadratmeter>24</quadratmeter>
+        <typ>Buero</typ>
+        <arbeitsplaetze>2</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>20</quadratmeter>
+        <typ>Vorlesungssaal</typ>
+        <arbeitsplaetze/>
+      </raum>
+    </geschoss>
+    <!-- ab hier ergaenzt -->
+    <geschoss stockwerk="3">
+      <raum>
+        <quadratmeter>60</quadratmeter>
+        <typ>Poolraum</typ>
+        <arbeitsplaetze>30</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>8</quadratmeter>
+        <typ>Toilette</typ>
+        <arbeitsplaetze/>
+      </raum>
+    </geschoss>
+  </gebaeude>
+  <gebaeude>
+    <bezeichnung>E-Bau</bezeichnung>
+    <adresse>Moltkestrasse 30</adresse>
+    <geschoss stockwerk="1">
+      <raum>
+        <quadratmeter>150</quadratmeter>
+        <typ>Vorlesungssaal</typ>
+        <arbeitsplaetze/>
+      </raum>
+      <raum>
+        <quadratmeter>18</quadratmeter>
+        <typ>Sekretariat</typ>
+        <arbeitsplaetze>1</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>10</quadratmeter>
+        <typ>Toilette</typ>
+        <arbeitsplaetze/>
+      </raum>
+    </geschoss>
+    <geschoss stockwerk="2">
+      <raum>
+        <quadratmeter>25</quadratmeter>
+        <typ>Sekretariat</typ>
+        <arbeitsplaetze>2</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>30</quadratmeter>
+        <typ>Buero</typ>
+        <arbeitsplaetze>3</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>16</quadratmeter>
+        <typ>Buero</typ>
+        <arbeitsplaetze>1</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>45</quadratmeter>
+        <typ>Poolraum</typ>
+        <arbeitsplaetze>20</arbeitsplaetze>
+      </raum>
+    </geschoss>
+    <geschoss stockwerk="3">
+      <raum>
+        <quadratmeter>90</quadratmeter>
+        <typ>Vorlesungssaal</typ>
+        <arbeitsplaetze/>
+      </raum>
+      <raum>
+        <quadratmeter>20</quadratmeter>
+        <typ>Buero</typ>
+        <arbeitsplaetze>2</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>30</quadratmeter>
+        <typ>Konferenzraum</typ>
+        <arbeitsplaetze/>
+      </raum>
+      <raum>
+        <quadratmeter>10</quadratmeter>
+        <typ>Toilette</typ>
+        <arbeitsplaetze/>
+      </raum>
+    </geschoss>
+  </gebaeude>
+  <gebaeude>
+    <bezeichnung>R-Bau</bezeichnung>
+    <adresse>Moltkestrasse 30</adresse>
+    <geschoss stockwerk="1">
+      <raum>
+        <quadratmeter>120</quadratmeter>
+        <typ>Vorlesungssaal</typ>
+        <arbeitsplaetze/>
+      </raum>
+      <raum>
+        <quadratmeter>12</quadratmeter>
+        <typ>Toilette</typ>
+        <arbeitsplaetze/>
+      </raum>
+    </geschoss>
+    <geschoss stockwerk="2">
+      <raum>
+        <quadratmeter>35</quadratmeter>
+        <typ>Buero</typ>
+        <arbeitsplaetze>4</arbeitsplaetze>
+      </raum>
+      <raum>
+        <quadratmeter>12</quadratmeter>
+        <typ>Toilette</typ>
+        <arbeitsplaetze/>
+      </raum>
+    </geschoss>
+  </gebaeude>
+  <gebaeude>
+    <bezeichnung>I-Bau</bezeichnung>
+    <adresse>Amalienstrasse 12</adresse>
+    <geschoss stockwerk="1">
+      <raum>
+        <quadratmeter>80</quadratmeter>
+        <typ>Vorlesungssaal</typ>
+        <arbeitsplaetze/>
+      </raum>
+      <raum>
+        <quadratmeter>40</quadratmeter>
+        <typ>Poolraum</typ>
+        <arbeitsplaetze>16</arbeitsplaetze>
+      </raum>
+    </geschoss>
+  </gebaeude>
+</hochschule-karlsruhe>

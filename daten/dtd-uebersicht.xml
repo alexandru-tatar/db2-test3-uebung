@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Anhang C aus ss14-test3-gruppe-c (DTD-Aufgabe) -->
+<gebaeude-uebersicht>
+  <gebaeude name="M-Bau" stockwerke="3"/>
+  <gebaeude name="R-Bau" stockwerke="2"/>
+  <gebaeude name="E-Bau" stockwerke="3"/>
+</gebaeude-uebersicht>

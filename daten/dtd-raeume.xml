@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Anhang B aus ss14-test3-gruppe-b (DTD-Aufgabe).
+     Achtung: arbeitsplaetze kann im Original auch leer sein (<arbeitsplaetze/>). -->
+<raeume>
+  <raum>
+    <quadratmeter>24</quadratmeter>
+    <typ>Buero</typ>
+    <arbeitsplaetze>2</arbeitsplaetze>
+  </raum>
+  <raum>
+    <quadratmeter>44</quadratmeter>
+    <typ>Buero</typ>
+    <arbeitsplaetze>2</arbeitsplaetze>
+  </raum>
+</raeume>

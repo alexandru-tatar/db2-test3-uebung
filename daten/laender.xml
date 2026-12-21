@@ -1,0 +1,272 @@
+<Laender>
+  <Land id="AL">
+    <Name>Albania</Name>
+    <Hauptstadt>Tirana</Hauptstadt>
+    <Einwohner>3249136</Einwohner>
+  </Land>
+  <Land id="GR">
+    <Name>Greece</Name>
+    <Hauptstadt>Athina</Hauptstadt>
+    <Einwohner>10816286</Einwohner>
+  </Land>
+  <Land id="MK">
+    <Name>North Macedonia</Name>
+    <Hauptstadt>Skopje</Hauptstadt>
+    <Einwohner>2059794</Einwohner>
+  </Land>
+  <Land id="SRB">
+    <Name>Serbia</Name>
+    <Hauptstadt>Beograd</Hauptstadt>
+    <Einwohner>7120666</Einwohner>
+  </Land>
+  <Land id="MNE">
+    <Name>Montenegro</Name>
+    <Hauptstadt>Podgorica</Hauptstadt>
+    <Einwohner>620029</Einwohner>
+  </Land>
+  <Land id="KOS">
+    <Name>Kosovo</Name>
+    <Hauptstadt>Prishtine</Hauptstadt>
+    <Einwohner>1733872</Einwohner>
+  </Land>
+  <Land id="AND">
+    <Name>Andorra</Name>
+    <Hauptstadt>Andorra la Vella</Hauptstadt>
+    <Einwohner>78115</Einwohner>
+  </Land>
+  <Land id="F">
+    <Name>France</Name>
+    <Hauptstadt>Paris</Hauptstadt>
+    <Einwohner>64300821</Einwohner>
+  </Land>
+  <Land id="E">
+    <Name>Spain</Name>
+    <Hauptstadt>Madrid</Hauptstadt>
+    <Einwohner>46815916</Einwohner>
+  </Land>
+  <Land id="CZ">
+    <Name>Czech Republic</Name>
+    <Hauptstadt>Praha</Hauptstadt>
+    <Einwohner>10321120</Einwohner>
+  </Land>
+  <Land id="SK">
+    <Name>Slovakia</Name>
+    <Hauptstadt>Bratislava</Hauptstadt>
+    <Einwohner>5397036</Einwohner>
+  </Land>
+  <Land id="D">
+    <Name>Germany</Name>
+    <Hauptstadt>Berlin</Hauptstadt>
+    <Einwohner>82501000</Einwohner>
+  </Land>
+  <Land id="H">
+    <Name>Hungary</Name>
+    <Hauptstadt>Budapest</Hauptstadt>
+    <Einwohner>9937628</Einwohner>
+  </Land>
+  <Land id="I">
+    <Name>Italy</Name>
+    <Hauptstadt>Roma</Hauptstadt>
+    <Einwohner>59433744</Einwohner>
+  </Land>
+  <Land id="CH">
+    <Name>Switzerland</Name>
+    <Hauptstadt>Bern</Hauptstadt>
+    <Einwohner>8139631</Einwohner>
+  </Land>
+  <Land id="FL">
+    <Name>Liechtenstein</Name>
+    <Hauptstadt>Vaduz</Hauptstadt>
+    <Einwohner>36149</Einwohner>
+  </Land>
+  <Land id="A">
+    <Name>Austria</Name>
+    <Hauptstadt>Wien</Hauptstadt>
+    <Einwohner>8499759</Einwohner>
+  </Land>
+  <Land id="EW">
+    <Name>Estonia</Name>
+    <Hauptstadt>Tallinn</Hauptstadt>
+    <Einwohner>1294455</Einwohner>
+  </Land>
+  <Land id="LV">
+    <Name>Latvia</Name>
+    <Hauptstadt>Rīga</Hauptstadt>
+    <Einwohner>2201196</Einwohner>
+  </Land>
+  <Land id="LT">
+    <Name>Lithuania</Name>
+    <Hauptstadt>Vilnius</Hauptstadt>
+    <Einwohner>2979310</Einwohner>
+  </Land>
+  <Land id="BY">
+    <Name>Belarus</Name>
+    <Hauptstadt>Minsk</Hauptstadt>
+    <Einwohner>9460692</Einwohner>
+  </Land>
+  <Land id="PL">
+    <Name>Poland</Name>
+    <Hauptstadt>Warszawa</Hauptstadt>
+    <Einwohner>38533789</Einwohner>
+  </Land>
+  <Land id="UA">
+    <Name>Ukraine</Name>
+    <Hauptstadt>Kyïv</Hauptstadt>
+    <Einwohner>45633637</Einwohner>
+  </Land>
+  <Land id="R">
+    <Name>Russia</Name>
+    <Hauptstadt>Moskva</Hauptstadt>
+    <Einwohner>148178487</Einwohner>
+  </Land>
+  <Land id="B">
+    <Name>Belgium</Name>
+    <Hauptstadt>Bruxelles</Hauptstadt>
+    <Einwohner>11099554</Einwohner>
+  </Land>
+  <Land id="L">
+    <Name>Luxembourg</Name>
+    <Hauptstadt>Luxembourg</Hauptstadt>
+    <Einwohner>524853</Einwohner>
+  </Land>
+  <Land id="NL">
+    <Name>Netherlands</Name>
+    <Hauptstadt>Amsterdam</Hauptstadt>
+    <Einwohner>15568034</Einwohner>
+  </Land>
+  <Land id="SLO">
+    <Name>Slovenia</Name>
+    <Hauptstadt>Ljubljana</Hauptstadt>
+    <Einwohner>2058821</Einwohner>
+  </Land>
+  <Land id="HR">
+    <Name>Croatia</Name>
+    <Hauptstadt>Zagreb</Hauptstadt>
+    <Einwohner>4290612</Einwohner>
+  </Land>
+  <Land id="BIH">
+    <Name>Bosnia and Herzegovina</Name>
+    <Hauptstadt>Sarajevo</Hauptstadt>
+    <Einwohner>3791622</Einwohner>
+  </Land>
+  <Land id="BG">
+    <Name>Bulgaria</Name>
+    <Hauptstadt>Sofia</Hauptstadt>
+    <Einwohner>7351234</Einwohner>
+  </Land>
+  <Land id="RO">
+    <Name>Romania</Name>
+    <Hauptstadt>Bucureşti</Hauptstadt>
+    <Einwohner>20121641</Einwohner>
+  </Land>
+  <Land id="TR">
+    <Name>Turkey</Name>
+    <Hauptstadt>Ankara</Hauptstadt>
+    <Einwohner>62484478</Einwohner>
+  </Land>
+  <Land id="DK">
+    <Name>Denmark</Name>
+    <Hauptstadt>Copenhagen</Hauptstadt>
+    <Einwohner>5678348</Einwohner>
+  </Land>
+  <Land id="IS">
+    <Name>Iceland</Name>
+    <Hauptstadt>Reykjavik</Hauptstadt>
+    <Einwohner>332529</Einwohner>
+  </Land>
+  <Land id="FARX">
+    <Name>Faroe Islands</Name>
+    <Hauptstadt>Tórshavn</Hauptstadt>
+    <Einwohner>48346</Einwohner>
+  </Land>
+  <Land id="IRL">
+    <Name>Ireland</Name>
+    <Hauptstadt>Dublin</Hauptstadt>
+    <Einwohner>4588252</Einwohner>
+  </Land>
+  <Land id="SF">
+    <Name>Finland</Name>
+    <Hauptstadt>Helsinki</Hauptstadt>
+    <Einwohner>5513130</Einwohner>
+  </Land>
+  <Land id="N">
+    <Name>Norway</Name>
+    <Hauptstadt>Oslo</Hauptstadt>
+    <Einwohner>5051275</Einwohner>
+  </Land>
+  <Land id="S">
+    <Name>Sweden</Name>
+    <Hauptstadt>Stockholm</Hauptstadt>
+    <Einwohner>8900954</Einwohner>
+  </Land>
+  <Land id="MC">
+    <Name>Monaco</Name>
+    <Hauptstadt>Monaco</Hauptstadt>
+    <Einwohner>36845</Einwohner>
+  </Land>
+  <Land id="V">
+    <Name>Vatican City</Name>
+    <Hauptstadt>Vatican City</Hauptstadt>
+    <Einwohner>840</Einwohner>
+  </Land>
+  <Land id="RSM">
+    <Name>San Marino</Name>
+    <Hauptstadt>San Marino</Hauptstadt>
+    <Einwohner>24521</Einwohner>
+  </Land>
+  <Land id="M">
+    <Name>Malta</Name>
+    <Hauptstadt>Valletta</Hauptstadt>
+    <Einwohner>475800</Einwohner>
+  </Land>
+  <Land id="GBM">
+    <Name>Isle of Man</Name>
+    <Hauptstadt>Douglas</Hauptstadt>
+    <Einwohner>84497</Einwohner>
+  </Land>
+  <Land id="MD">
+    <Name>Moldova</Name>
+    <Hauptstadt>Chişinău</Hauptstadt>
+    <Einwohner>3473900</Einwohner>
+  </Land>
+  <Land id="P">
+    <Name>Portugal</Name>
+    <Hauptstadt>Lisboa</Hauptstadt>
+    <Einwohner>10561614</Einwohner>
+  </Land>
+  <Land id="SVAX">
+    <Name>Svalbard</Name>
+    <Hauptstadt>Longyearbyen</Hauptstadt>
+    <Einwohner>2667</Einwohner>
+  </Land>
+  <Land id="GB">
+    <Name>United Kingdom</Name>
+    <Hauptstadt>London</Hauptstadt>
+    <Einwohner>64105654</Einwohner>
+  </Land>
+  <Land id="GBZ">
+    <Name>Gibraltar</Name>
+    <Hauptstadt>Gibraltar</Hauptstadt>
+    <Einwohner>32577</Einwohner>
+  </Land>
+  <Land id="GBG">
+    <Name>Guernsey</Name>
+    <Hauptstadt>Saint Peter Port</Hauptstadt>
+    <Einwohner>64540</Einwohner>
+  </Land>
+  <Land id="GBJ">
+    <Name>Jersey</Name>
+    <Hauptstadt>Saint Helier</Hauptstadt>
+    <Einwohner>97857</Einwohner>
+  </Land>
+  <Land id="KAZ">
+    <Name>Kazakhstan</Name>
+    <Hauptstadt>Astana</Hauptstadt>
+    <Einwohner>17165239</Einwohner>
+  </Land>
+  <Land id="CY">
+    <Name>Cyprus</Name>
+    <Hauptstadt>Lefkosia</Hauptstadt>
+    <Einwohner>1133803</Einwohner>
+  </Land>
+</Laender>

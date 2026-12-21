@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<!-- Anhang A aus ws13-test3 (a/b). Die ersten 4 Buecher sind original,
+     der Rest ist ergaenzte Uebungsdaten (fuer "..." im Original). -->
+<bibliothek name="HSKA">
+  <buch>
+    <titel>Datenbanken und XML</titel>
+    <verlag>Hanser</verlag>
+    <erscheinungsjahr>2001</erscheinungsjahr>
+    <autoren>
+      <autor>Peter Tomczyk</autor>
+      <autor>Wassilios Kazakos</autor>
+      <autor>Andreas P. Schmidt</autor>
+    </autoren>
+  </buch>
+  <buch>
+    <titel>Grundkurs Programmieren in Java</titel>
+    <verlag>Hanser</verlag>
+    <erscheinungsjahr>2006</erscheinungsjahr>
+    <autoren>
+      <autor>Dietmar Ratz</autor>
+      <autor>Jan Wiesenberger</autor>
+      <autor>Detlef Seese</autor>
+      <autor>Jens Scheffler</autor>
+    </autoren>
+  </buch>
+  <buch>
+    <titel>Sieben Wochen, sieben Datenbanken</titel>
+    <verlag>O&apos;Reilly</verlag>
+    <erscheinungsjahr>2012</erscheinungsjahr>
+    <autoren>
+      <autor>Jim R. Wilson</autor>
+      <autor>Eric Redmond</autor>
+    </autoren>
+  </buch>
+  <buch>
+    <titel>Datenbanken - Konzepte und Sprachen</titel>
+    <verlag>mitp</verlag>
+    <erscheinungsjahr>2004</erscheinungsjahr>
+    <autoren>
+      <autor>Andreas Heuer</autor>
+      <autor>Gunter Saake</autor>
+      <autor>Kai-Uwe Sattler</autor>
+    </autoren>
+  </buch>
+  <!-- ab hier ergaenzt -->
+  <buch>
+    <titel>Datenbankhandbuch</titel>
+    <verlag>Springer</verlag>
+    <erscheinungsjahr>1987</erscheinungsjahr>
+    <autoren>
+      <autor>Peter Lockemann</autor>
+      <autor>Joachim W. Schmidt</autor>
+    </autoren>
+  </buch>
+  <buch>
+    <titel>XML und Datenbanken - Grundlagen</titel>
+    <verlag>Springer</verlag>
+    <erscheinungsjahr>1999</erscheinungsjahr>
+    <autoren>
+      <autor>Peter Lockemann</autor>
+      <autor>Andreas Heuer</autor>
+      <autor>Gunter Saake</autor>
+    </autoren>
+  </buch>
+  <buch>
+    <titel>XML in a Nutshell</titel>
+    <verlag>O&apos;Reilly</verlag>
+    <erscheinungsjahr>2004</erscheinungsjahr>
+    <autoren>
+      <autor>Elliotte Rusty Harold</autor>
+      <autor>W. Scott Means</autor>
+    </autoren>
+  </buch>
+  <buch>
+    <titel>Einfuehrung in XML</titel>
+    <verlag>dpunkt</verlag>
+    <erscheinungsjahr>1998</erscheinungsjahr>
+    <autoren>
+      <autor>Andreas P. Schmidt</autor>
+    </autoren>
+  </buch>
+</bibliothek>

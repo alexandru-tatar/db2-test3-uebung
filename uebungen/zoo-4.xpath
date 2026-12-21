@@ -1,0 +1,4 @@
+(: daten: zoo.xml :)
+(: Gewicht zwischen 50 und 400 :)
+
+//Tier[@gewicht >= 50 and @gewicht <= 400]

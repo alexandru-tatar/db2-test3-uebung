@@ -1,0 +1,3 @@
+(: daten: flughaefen.xml :)
+(: Gib die Namen aller Flughaefen aus, die mehr als 20 km von der zugehoerigen Stadt entfernt sind. :)
+

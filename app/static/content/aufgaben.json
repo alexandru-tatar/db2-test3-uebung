@@ -1,0 +1,1213 @@
+{
+ "kapitel": [
+  {
+   "id": "xpath",
+   "titel": "XPath"
+  },
+  {
+   "id": "xquery",
+   "titel": "XQuery"
+  },
+  {
+   "id": "update",
+   "titel": "XQuery Update"
+  },
+  {
+   "id": "dtd",
+   "titel": "DTD"
+  },
+  {
+   "id": "sqlx",
+   "titel": "SQLX"
+  },
+  {
+   "id": "xmltype",
+   "titel": "XMLType in Oracle"
+  }
+ ],
+ "probetests": [
+  {
+   "id": "ws13a",
+   "titel": "WS 2013/14 · Gruppe a",
+   "datum": "7.1.2014",
+   "aufgaben": [
+    "ws13a-1-1",
+    "ws13a-1-2",
+    "ws13a-1-3",
+    "ws13a-2",
+    "ws13a-3"
+   ]
+  },
+  {
+   "id": "ws13b",
+   "titel": "WS 2013/14 · Gruppe b",
+   "datum": "7.1.2014",
+   "aufgaben": [
+    "ws13b-1-1",
+    "ws13b-1-2",
+    "ws13b-1-3",
+    "ws13b-2",
+    "ws13b-3"
+   ]
+  },
+  {
+   "id": "ss14a",
+   "titel": "SS 2014 · Gruppe a",
+   "datum": "5.6.2014",
+   "aufgaben": [
+    "ss14a-1-a",
+    "ss14a-1-b",
+    "ss14a-1-c",
+    "ss14a-2"
+   ]
+  },
+  {
+   "id": "ss14b",
+   "titel": "SS 2014 · Gruppe b",
+   "datum": "5.6.2014",
+   "aufgaben": [
+    "ss14b-1-a",
+    "ss14b-1-b",
+    "ss14b-1-c",
+    "ss14b-2"
+   ]
+  },
+  {
+   "id": "ss14c",
+   "titel": "SS 2014 · Gruppe c",
+   "datum": "6.6.2014",
+   "aufgaben": [
+    "ss14c-1-a",
+    "ss14c-1-b",
+    "ss14c-1-c",
+    "ss14c-2",
+    "ss14c-3"
+   ]
+  },
+  {
+   "id": "ss16a",
+   "titel": "SS 2016 · Gruppe A",
+   "datum": "9.6.2016",
+   "aufgaben": [
+    "ss16a-1-a",
+    "ss16a-1-b",
+    "ss16a-1-c",
+    "ss16a-2",
+    "ora-1"
+   ]
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "zoo-1",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Alle Pfleger",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib die Namen aller Pfleger aus (als Text).",
+   "loesung": "//Pfleger/text()",
+   "erklaerung": "<code>//Pfleger</code> findet alle Pfleger-Elemente egal wo. <code>/text()</code> liefert nur den Textknoten, also den Namen ohne Tags. Bei <i>Susi Sorglos</i> hängt noch ein <code>&lt;Frei/&gt;</code>-Element dran, das wird durch <code>text()</code> weggelassen.",
+   "hinweise": [
+    "<code>//</code> sucht in allen Ebenen.",
+    "Mit <code>text()</code> bekommst du nur den Text."
+   ],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-2",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Orte mit Gehege",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib alle Orte aus, die in einem <u>Gehege</u> liegen (nicht im Aquarium).",
+   "loesung": "//Gehege/Ort/text()",
+   "erklaerung": "Erst alle <code>Gehege</code>, dann deren Kind <code>Ort</code>. Das Aquarium hat auch einen Ort, der fällt so automatisch raus.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-3",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Donnerstags frei",
+   "daten": "zoo.xml",
+   "aufgabe": "Welche Pfleger haben am <u>Do</u> frei? (Name als Text)",
+   "loesung": "//Pfleger[Frei/@tag='Do']/text()",
+   "erklaerung": "Prädikat auf dem Pfleger: <code>[Frei/@tag='Do']</code> heißt „hat ein Kind Frei mit Attribut tag = Do“. Alternative aus der Vorlesung: <code>//Frei[@tag='Do']/../text()</code> (erst Frei suchen, dann mit <code>..</code> zum Elternknoten).",
+   "hinweise": [
+    "Attribute sprichst du mit <code>@</code> an.",
+    "Du kannst im Prädikat einen Pfad verwenden: <code>[Kind/@attr='x']</code>"
+   ],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-4",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Gewicht zwischen 50 und 400",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib die Art aller Tiere aus, die zwischen <u>50</u> und <u>400</u> kg wiegen.",
+   "loesung": "//Tier[@gewicht >= 50 and @gewicht <= 400]/@art",
+   "erklaerung": "Zwei Bedingungen verknüpfst du mit <code>and</code>. Beim Vergleich mit einer Zahl wird der Attributwert automatisch als Zahl behandelt.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-5",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Das vorletzte Tier",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib die Art des vorletzten Tiers im Zoo aus.",
+   "loesung": "//Tier[last() - 1]/@art",
+   "erklaerung": "<code>last()</code> ist die Position des letzten Elements, <code>last()-1</code> die des vorletzten. Eine Zahl im Prädikat bedeutet immer <i>Position</i>. Die Zählung beginnt bei 1!",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-6",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Mehr als ein Pfleger",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib die Art aller Tiere aus, die <u>mehr als einen</u> Pfleger haben.",
+   "loesung": "//Tier[count(Pfleger) > 1]/@art",
+   "erklaerung": "<code>count()</code> zählt die Knoten im Prädikat. Ein häufiger Fehler ist <code>//Tier[Pfleger > 1]</code>. Das vergleicht den <i>Text</i> der Pfleger mit 1, nicht ihre Anzahl.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-7",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Wie viele Tiere?",
+   "daten": "zoo.xml",
+   "aufgabe": "Wie viele Tiere gibt es im Zoo?",
+   "loesung": "count(//Tier)",
+   "erklaerung": "<code>count()</code> um den ganzen Pfad liefert eine Zahl.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-8",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Delphin in Pfund",
+   "daten": "zoo.xml",
+   "aufgabe": "Wie viel <u>Pfund</u> wiegt der Delphin? (1 kg = 2 Pfund)",
+   "loesung": "//Tier[@art='Delphin']/@gewicht * 2",
+   "erklaerung": "XPath kann rechnen: <code>+ - * div mod</code>. Achtung: Dividieren heißt <code>div</code>, nicht <code>/</code>, denn <code>/</code> ist der Pfadtrenner.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-9",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Kein freier Tag",
+   "daten": "zoo.xml",
+   "aufgabe": "Welche Pfleger haben <u>keinen</u> freien Tag? (Name als Text)",
+   "loesung": "//Pfleger[not(Frei)]/text()",
+   "erklaerung": "<code>not(Frei)</code> ist wahr, wenn es kein Kind-Element <code>Frei</code> gibt. Ein leerer Knoten gilt als <i>falsch</i>, ein vorhandener als <i>wahr</i>.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-10",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Ungerade Positionen",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib die Art der Tiere an ungerader Position aus (1., 3., 5., …).",
+   "loesung": "//Tier[position() mod 2 = 1]/@art",
+   "erklaerung": "<code>position()</code> ist die Position im aktuellen Kontext, <code>mod</code> der Rest einer Division.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "zoo-11",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Achsen: following-sibling",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib die freien Tage (Attribut <code>tag</code>) der Pfleger aus, die ein Tier im <u>Aquarium</u> betreuen. Navigiere dafür vom <code>Aquarium</code> aus über die Achse <code>following-sibling</code>.",
+   "loesung": "//Aquarium/following-sibling::Pfleger/Frei/@tag",
+   "erklaerung": "<code>following-sibling::Pfleger</code> sind alle Geschwister nach dem Aquarium, die Pfleger heißen. Das Beispiel stammt aus der Vorlesung (Folie 9).",
+   "hinweise": [
+    "Syntax eines Schritts: <code>Achse::Knotentest[Prädikat]</code>"
+   ],
+   "quelle": "Übung",
+   "pflicht": [
+    "following-sibling::"
+   ]
+  },
+  {
+   "id": "zoo-12",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Langform schreiben",
+   "daten": "zoo.xml",
+   "aufgabe": "Schreibe <code>//Tier[*/Ort/text()='Aquahouse']/@art</code> in der <b>ausführlichen Schreibweise</b> (mit <code>descendant::</code>, <code>child::</code>, <code>attribute::</code>, also ohne <code>//</code>, <code>@</code> und ohne abgekürzte Kindschritte).",
+   "loesung": "/descendant::Tier[child::*/child::Ort/child::text()='Aquahouse']/attribute::art",
+   "erklaerung": "Die Abkürzungen: <code>//x</code> entspricht ungefähr <code>/descendant::x</code>, <code>x</code> = <code>child::x</code>, <code>@x</code> = <code>attribute::x</code>, <code>..</code> = <code>parent::node()</code>, <code>.</code> = <code>self::node()</code>.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "pflicht": [
+    "descendant::",
+    "child::",
+    "attribute::"
+   ],
+   "verboten": [
+    "//",
+    "@"
+   ]
+  },
+  {
+   "id": "zoo-13",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Achsen: parent",
+   "daten": "zoo.xml",
+   "aufgabe": "Gib die Namen aller Elemente aus, die <u>direkt oberhalb</u> von <code>Ort</code> stehen. Verwende die Funktion <code>name()</code>.",
+   "loesung": "//Ort/parent::*/name()",
+   "erklaerung": "<code>parent::*</code> ist der Elternknoten, egal wie er heißt. <code>name()</code> als letzter Schritt (erlaubt ab XPath 2.0) liefert den Elementnamen.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "ungeordnet": true
+  },
+  {
+   "id": "ws13a-1-1",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Bücher von Peter Lockemann",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Wie viele Bücher hat Herr <u>Peter Lockemann</u> geschrieben?",
+   "loesung": "count(//buch[autoren/autor='Peter Lockemann'])",
+   "erklaerung": "Das Prädikat <code>[autoren/autor='Peter Lockemann']</code> ist wahr, wenn <i>irgendein</i> Autor so heißt. Ein Vergleich mit einer Knotenmenge ist <b>existenziell</b>.",
+   "hinweise": [],
+   "quelle": "WS13 Gruppe a, A1.1"
+  },
+  {
+   "id": "ws13a-1-2",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Mehr als 2 Autoren",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Welche Bücher haben mehr als <u>2</u> Autoren? (Ausgabe: Titel der Bücher)",
+   "loesung": "//buch[count(autoren/autor) > 2]/titel/text()",
+   "erklaerung": "Zählen im Prädikat mit <code>count()</code>, dann zum Titel navigieren.",
+   "hinweise": [],
+   "quelle": "WS13 Gruppe a, A1.2"
+  },
+  {
+   "id": "ws13a-1-3",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "XML-Bücher vor 2000",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Welche Bücher mit <u>XML</u> im Titel sind vor 2000 erschienen? (Ausgabe: Titel der Bücher)",
+   "loesung": "//buch[contains(titel, 'XML') and erscheinungsjahr < 2000]/titel/text()",
+   "erklaerung": "<code>contains(str1, str2)</code> prüft, ob str2 in str1 vorkommt. Achte auf die Reihenfolge der Argumente: erst der Text, in dem gesucht wird, dann der Suchbegriff.",
+   "hinweise": [
+    "Hinweis aus dem Test: <code>contains(str1, str2)</code> prüft, ob str2 in str1 vorkommt."
+   ],
+   "quelle": "WS13 Gruppe a, A1.3"
+  },
+  {
+   "id": "ws13b-1-1",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Autoren eines Buchs",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Wer ist Autor des Buchs <u>Datenbanken - Konzepte und Sprachen</u>? (Ausgabe: Name der Autoren)",
+   "loesung": "//buch[titel='Datenbanken - Konzepte und Sprachen']/autoren/autor/text()",
+   "erklaerung": "Buch über den Titel auswählen, dann nach unten zu den Autoren.",
+   "hinweise": [],
+   "quelle": "WS13 Gruppe b, A1.1"
+  },
+  {
+   "id": "ws13b-1-2",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Erster Autor nach 1999",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Gib den jeweils <u>ersten</u> Autor aller <u>nach 1999</u> erschienenen Bücher aus. (Ausgabe: Name des Autors)",
+   "loesung": "//buch[erscheinungsjahr > 1999]/autoren/autor[1]/text()",
+   "erklaerung": "<code>autor[1]</code> ist der erste Autor <i>innerhalb jedes</i> <code>autoren</code>-Elements. Vorsicht: <code>(//buch[…]/autoren/autor)[1]</code> mit Klammern wäre nur der allererste Autor insgesamt.",
+   "hinweise": [],
+   "quelle": "WS13 Gruppe b, A1.2"
+  },
+  {
+   "id": "ws13b-1-3",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Verlage mit XML-Büchern",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Welche Verlage haben Bücher mit <u>XML</u> im Titel im Programm? (Ausgabe: Name des Verlags)",
+   "loesung": "//buch[contains(titel, 'XML')]/verlag/text()",
+   "erklaerung": "Mit XPath 1.0 lassen sich Duplikate nicht entfernen. Das ginge erst in XPath 2.0/XQuery mit <code>distinct-values(…)</code>.",
+   "hinweise": [],
+   "quelle": "WS13 Gruppe b, A1.3"
+  },
+  {
+   "id": "ss14a-1-a",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Räume im M-Bau",
+   "daten": "hochschule.xml",
+   "aufgabe": "Wie viele Räume hat das Gebäude mit der Bezeichnung <u>M-Bau</u>?",
+   "loesung": "count(//gebaeude[bezeichnung='M-Bau']//raum)",
+   "erklaerung": "Räume hängen unter <code>geschoss</code>, deshalb <code>//raum</code> unterhalb des Gebäudes (oder ausgeschrieben <code>/geschoss/raum</code>).",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe a, A1a"
+  },
+  {
+   "id": "ss14a-1-b",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Poolraum-Arbeitsplätze",
+   "daten": "hochschule.xml",
+   "aufgabe": "Wie viele <u>Poolraumarbeitsplätze</u> gibt es an der Hochschule?",
+   "loesung": "sum(//raum[typ='Poolraum']/arbeitsplaetze)",
+   "erklaerung": "<code>sum()</code> addiert die Zahlenwerte aller ausgewählten Knoten.",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe a, A1b"
+  },
+  {
+   "id": "ss14a-1-c",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Gebäude mit mind. 10 Räumen",
+   "daten": "hochschule.xml",
+   "aufgabe": "In welchen Gebäuden gibt es mindestens <u>10</u> Räume?",
+   "loesung": "//gebaeude[count(.//raum) >= 10]/bezeichnung/text()",
+   "erklaerung": "Wichtig ist der Punkt in <code>.//raum</code>: Er zählt nur die Räume <i>dieses</i> Gebäudes. Ohne Punkt würde <code>//raum</code> wieder bei der Wurzel anfangen und alle Räume der Hochschule zählen!",
+   "hinweise": [
+    "Im Prädikat ist der Kontext das aktuelle Gebäude.",
+    "<code>//raum</code> im Prädikat startet trotzdem bei der Dokumentwurzel."
+   ],
+   "quelle": "SS14 Gruppe a, A1c"
+  },
+  {
+   "id": "ss14b-1-a",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Toiletten im R-Bau",
+   "daten": "hochschule.xml",
+   "aufgabe": "In welchen Stockwerken befinden sich die <u>Toiletten</u> im <u>R-Bau</u>?",
+   "loesung": "//gebaeude[bezeichnung='R-Bau']/geschoss[raum/typ='Toilette']/@stockwerk",
+   "erklaerung": "Zwei Prädikate auf zwei Ebenen: zuerst das Gebäude wählen, dann die Geschosse, die eine Toilette haben.",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe b, A1a"
+  },
+  {
+   "id": "ss14b-1-b",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Räume im 2. Stock des M-Baus",
+   "daten": "hochschule.xml",
+   "aufgabe": "Gib alle Räume im <u>2. Stockwerk</u> des <u>M-Baus</u> aus.",
+   "loesung": "//gebaeude[bezeichnung='M-Bau']/geschoss[@stockwerk=2]/raum",
+   "erklaerung": "Hier sind ganze <code>raum</code>-Elemente gefragt.",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe b, A1b"
+  },
+  {
+   "id": "ss14b-1-c",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Quadratmeter Büro",
+   "daten": "hochschule.xml",
+   "aufgabe": "Wie viel Quadratmeter <u>Büro</u> stehen in der Hochschule zur Verfügung? (nur Büros)",
+   "loesung": "sum(//raum[typ='Buero']/quadratmeter)",
+   "erklaerung": "Achtung auf die Schreibweise im Dokument: <code>Buero</code>, nicht <code>Büro</code>. Ein Stringvergleich muss exakt passen.",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe b, A1c"
+  },
+  {
+   "id": "ss14c-1-a",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Sekretariate im E-Bau",
+   "daten": "hochschule.xml",
+   "aufgabe": "Wie viel Quadratmeter haben die <u>Sekretariate</u> im <u>E-Bau</u>? (Summe)",
+   "loesung": "sum(//gebaeude[bezeichnung='E-Bau']//raum[typ='Sekretariat']/quadratmeter)",
+   "erklaerung": "Ohne <code>sum()</code> bekommst du die einzelnen Werte. Im Test wird beides meist akzeptiert, aber die Summe ist die genaue Antwort.",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe c, A1a"
+  },
+  {
+   "id": "ss14c-1-b",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Gebäude an der Moltkestraße",
+   "daten": "hochschule.xml",
+   "aufgabe": "Welche Gebäude stehen an der <u>Moltkestraße</u>?",
+   "loesung": "//gebaeude[contains(adresse, 'Moltkestrasse')]/bezeichnung/text()",
+   "erklaerung": "Die Adresse enthält noch die Hausnummer, deshalb <code>contains</code> statt <code>=</code>. Im Dokument steht übrigens <code>Moltkestrasse</code> mit ss.",
+   "hinweise": [
+    "Tipp: <code>contains(str1, str2)</code>"
+   ],
+   "quelle": "SS14 Gruppe c, A1b"
+  },
+  {
+   "id": "ss14c-1-c",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Große Vorlesungssäle",
+   "daten": "hochschule.xml",
+   "aufgabe": "In welchen Gebäuden befinden sich <u>Vorlesungssäle</u> mit mindestens <u>100</u> Quadratmeter?",
+   "loesung": "//gebaeude[.//raum[typ='Vorlesungssaal' and quadratmeter >= 100]]/bezeichnung/text()",
+   "erklaerung": "Beide Bedingungen müssen für <b>denselben</b> Raum gelten, deshalb stehen sie im selben Prädikat. <code>//gebaeude[.//raum/typ='Vorlesungssaal' and .//raum/quadratmeter >= 100]</code> wäre falsch: Da könnten ein kleiner Vorlesungssaal und ein großes Büro zusammen passen.",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe c, A1c"
+  },
+  {
+   "id": "ss16a-1-a",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Höhe Frankfurt/Main",
+   "daten": "flughaefen.xml",
+   "aufgabe": "Wie hoch liegt der Flughafen <u>Frankfurt/Main</u>?",
+   "loesung": "//flughafen[name='Frankfurt/Main']/position/@hoehe",
+   "erklaerung": "Die Höhe ist ein Attribut von <code>position</code>.",
+   "hinweise": [],
+   "quelle": "SS16 Gruppe A, A1a"
+  },
+  {
+   "id": "ss16a-1-b",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Terminals in Paris",
+   "daten": "flughaefen.xml",
+   "aufgabe": "Über wie viele Terminals verfügt die Stadt <u>Paris</u>?",
+   "loesung": "sum(//flughafen[stadt='Paris']/terminals)",
+   "erklaerung": "Paris hat zwei Flughäfen. Gefragt ist die Summe der Terminals beider Flughäfen.",
+   "hinweise": [],
+   "quelle": "SS16 Gruppe A, A1b"
+  },
+  {
+   "id": "ss16a-1-c",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Mehr als 20 km entfernt",
+   "daten": "flughaefen.xml",
+   "aufgabe": "Gib die Namen aller Flughäfen aus, die mehr als <u>20</u> Kilometer von der zugehörigen Stadt entfernt sind.",
+   "loesung": "//flughafen[stadt/@entfernung > 20]/name/text()",
+   "erklaerung": "Kleine Falle im Originaldokument: Bei Orly heißt das Attribut <code>enternung</code> (Tippfehler). Orly taucht deshalb nicht auf, ist aber mit 9 km ohnehin nicht betroffen.",
+   "hinweise": [],
+   "quelle": "SS16 Gruppe A, A1c"
+  },
+  {
+   "id": "mon-1",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Spanische Millionenstädte",
+   "daten": "mondial.xml",
+   "aufgabe": "Gib die Namen aller Städte in <u>Spain</u> mit mehr als <u>1.000.000</u> Einwohnern aus (Beispiel aus der Vorlesung).",
+   "loesung": "//country[name='Spain']//city[population > 1000000]/name/text()",
+   "erklaerung": "Eine Stadt hat mehrere <code>population</code>-Elemente (verschiedene Jahre). <code>population &gt; 1000000</code> ist wahr, wenn <i>mindestens eines</i> davon größer ist. Städte liegen in Mondial oft unter <code>province</code>, deshalb <code>//city</code>.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "ungeordnet": true
+  },
+  {
+   "id": "mon-2",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Hauptstadt per ID",
+   "daten": "mondial.xml",
+   "aufgabe": "Gib den Namen der Hauptstadt von <u>Germany</u> aus. Das Land speichert im Attribut <code>capital</code> nur die <code>id</code> der Stadt.",
+   "loesung": "//city[@id = //country[name='Germany']/@capital]/name/text()",
+   "erklaerung": "Ein „Join“ in XPath: Im Prädikat steht ein zweiter, absoluter Pfad. Das ist ID/IDREF-Navigation von Hand.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "mon-3",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Nachbarländer zählen",
+   "daten": "mondial.xml",
+   "aufgabe": "Wie viele Nachbarländer hat das Land mit dem <code>car_code</code> <u>D</u>?",
+   "loesung": "count(//country[@car_code='D']/border)",
+   "erklaerung": "Jede Grenze ist ein <code>border</code>-Element.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "mon-4",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Mehrheitlich muslimisch",
+   "daten": "mondial.xml",
+   "aufgabe": "Gib die Namen aller Länder aus, in denen mehr als <u>50</u> % der Bevölkerung der Religion <u>Muslim</u> angehören.",
+   "loesung": "//country[religion[. = 'Muslim' and @percentage > 50]]/name/text()",
+   "erklaerung": "Verschachteltes Prädikat: Beide Bedingungen gelten für <b>dasselbe</b> <code>religion</code>-Element. <code>.</code> ist der Textinhalt des aktuellen Elements.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "ungeordnet": true
+  },
+  {
+   "id": "mon-5",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Länder an der Donau",
+   "daten": "mondial.xml",
+   "aufgabe": "Durch welche Länder fließt die <u>Donau</u>? Gib die Ländernamen aus. Der Fluss verweist über <code>located/@country</code> auf den <code>car_code</code> der Länder.",
+   "loesung": "//country[@car_code = //river[name='Donau']/located/@country]/name/text()",
+   "erklaerung": "Der Vergleich <code>@car_code = (Menge)</code> ist wahr, wenn der car_code in der Menge vorkommt.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "ungeordnet": true
+  },
+  {
+   "id": "mon-6",
+   "kapitel": "xpath",
+   "sprache": "xpath",
+   "titel": "Größte Stadt Frankreichs (staedte.xml)",
+   "daten": "staedte.xml",
+   "aufgabe": "In <code>staedte.xml</code>: Gib den Namen der Stadt mit dem Ländercode <u>F</u> aus, die die meisten Einwohner hat.",
+   "loesung": "//Stadt[@laendercode='F'][Einwohner = max(//Stadt[@laendercode='F']/Einwohner)]/Name/text()",
+   "erklaerung": "<code>max()</code> gibt es ab XPath 2.0. Das Prädikat vergleicht jede Stadt mit dem Maximum.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "ws13a-3",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Alle Autoren sortiert",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Erstelle ein XQuery-Statement, das aus <code>bibliothek.xml</code> alle Autoren extrahiert und <u>alphabetisch sortiert ohne Duplikate</u> in folgendem Format zurückliefert:<pre>&lt;Autoren&gt;\n  &lt;Autor&gt;Andreas Heuer&lt;/Autor&gt;\n  &lt;Autor&gt;Andreas P. Schmidt&lt;/Autor&gt;\n  ...\n&lt;/Autoren&gt;</pre>",
+   "loesung": "<Autoren>{\n  for $a in distinct-values(doc(\"bibliothek.xml\")//autor)\n  order by $a\n  return <Autor>{$a}</Autor>\n}</Autoren>",
+   "erklaerung": "<code>distinct-values</code> entfernt Duplikate und liefert die <b>Werte</b> (Strings), keine Elemente. Deshalb baust du das <code>&lt;Autor&gt;</code>-Element mit <code>{$a}</code> selbst neu. Das äußere Element steht <i>außerhalb</i> der Schleife, die geschweiften Klammern wechseln von XML zurück zu XQuery.",
+   "hinweise": [
+    "Für Duplikate gibt es <code>distinct-values(…)</code>.",
+    "Sortieren mit <code>order by</code> vor dem <code>return</code>.",
+    "Das Wurzelelement muss um die ganze FLWOR-Schleife herum stehen: <code>&lt;Autoren&gt;{ … }&lt;/Autoren&gt;</code>"
+   ],
+   "quelle": "WS13 Gruppe a, A3"
+  },
+  {
+   "id": "ws13b-2",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Alle Verlage sortiert",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Erstelle ein XQuery-Statement, das aus <code>bibliothek.xml</code> alle Verlage extrahiert und <u>alphabetisch sortiert ohne Duplikate</u> zurückliefert:<pre>&lt;Verlage&gt;\n  &lt;Verlag&gt;Hanser&lt;/Verlag&gt;\n  &lt;Verlag&gt;O'Reilly&lt;/Verlag&gt;\n  &lt;Verlag&gt;mitp&lt;/Verlag&gt;\n&lt;/Verlage&gt;</pre>",
+   "loesung": "<Verlage>{\n  for $v in distinct-values(doc(\"bibliothek.xml\")//verlag)\n  order by $v\n  return <Verlag>{$v}</Verlag>\n}</Verlage>",
+   "erklaerung": "Im Original steht <i>mitp</i> hinter <i>O'Reilly</i>. Das liegt daran, dass Großbuchstaben bei der Sortierung vor Kleinbuchstaben kommen (Unicode-Reihenfolge).",
+   "hinweise": [],
+   "quelle": "WS13 Gruppe b, A2"
+  },
+  {
+   "id": "ss14c-2",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Gebäudeübersicht",
+   "daten": "hochschule.xml",
+   "aufgabe": "Erstelle ein XQuery-Statement, das aus dem Gebäude-Dokument (im Test <code>hochschulmanagement.xml</code>, hier <code>hochschule.xml</code>) diese Ausgabe erzeugt:<pre>&lt;gebaeude-uebersicht&gt;\n  &lt;gebaeude name=\"M-Bau\" stockwerke=\"3\"/&gt;\n  &lt;gebaeude name=\"E-Bau\" stockwerke=\"3\"/&gt;\n  ...\n&lt;/gebaeude-uebersicht&gt;</pre>",
+   "loesung": "<gebaeude-uebersicht>{\n  for $g in doc(\"hochschule.xml\")//gebaeude\n  return <gebaeude name=\"{$g/bezeichnung}\" stockwerke=\"{count($g/geschoss)}\"/>\n}</gebaeude-uebersicht>",
+   "erklaerung": "Attributwerte berechnest du mit <code>attr=\"{ausdruck}\"</code>. Ein Element wie <code>$g/bezeichnung</code> wird im Attribut automatisch zu seinem Text.",
+   "hinweise": [
+    "Hinweis aus dem Test: <code>count(…)</code> zählt die Knoten einer Sequenz."
+   ],
+   "quelle": "SS14 Gruppe c, A2"
+  },
+  {
+   "id": "ss16a-2",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Flughäfen auf der Nordhalbkugel",
+   "daten": "flughaefen.xml",
+   "aufgabe": "Erstelle ein XQuery-Statement, das alle Flughäfen auf der <u>Nordhalbkugel</u> (positiver Breitengrad) so ausgibt:<pre>&lt;flughaefen&gt;\n  &lt;stadt name=\"Frankfurt am Main\" flughafen=\"Frankfurt/Main\"/&gt;\n  &lt;stadt name=\"Paris\" flughafen=\"Orly\"/&gt;\n  ...\n&lt;/flughaefen&gt;</pre>",
+   "loesung": "<flughaefen>{\n  for $f in doc(\"flughaefen.xml\")//flughafen\n  where xs:float($f/position/@breite) > 0\n  return <stadt name=\"{$f/stadt}\" flughafen=\"{$f/name}\"/>\n}</flughaefen>",
+   "erklaerung": "<code>xs:float(…)</code> wandelt den Attributtext in eine Zahl um. Ohne Umwandlung würde ein Textvergleich gemacht.",
+   "hinweise": [
+    "Hinweis aus dem Test: Die Umwandlung in eine Gleitpunktzahl erfolgt mit <code>xs:float(…)</code>."
+   ],
+   "quelle": "SS16 Gruppe A, A2"
+  },
+  {
+   "id": "xq-1",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Bevölkerungsreiche Länder",
+   "daten": "laender.xml",
+   "aufgabe": "Gib aus <code>laender.xml</code> alle Länder mit mehr als <u>50.000.000</u> Einwohnern aus, <u>absteigend</u> nach Einwohnern sortiert:<pre>&lt;country id=\"R\"&gt;\n  &lt;population&gt;148178487&lt;/population&gt;\n  &lt;name&gt;Russia&lt;/name&gt;\n&lt;/country&gt;\n...</pre>",
+   "loesung": "for $c in doc(\"laender.xml\")/Laender/Land\nlet $name := $c/Name/text()\nlet $einwohner := xs:integer($c/Einwohner/text())\nwhere $einwohner > 50000000\norder by $einwohner descending\nreturn <country id=\"{$c/@id}\">\n  <population>{$einwohner}</population>\n  <name>{$name}</name>\n</country>",
+   "erklaerung": "Das ist das FLWOR-Beispiel aus der Vorlesung (Folie 17). Ohne <code>xs:integer</code> würde <code>order by</code> als <b>Text</b> sortieren, dann käme z. B. 9 nach 10.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-2",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Stadtbewohner Frankreichs",
+   "daten": "staedte.xml",
+   "aufgabe": "Wie viele Menschen leben in den Städten mit dem Ländercode <u>F</u>? Ausgabe: <code>&lt;stadtbewohner&gt;…&lt;/stadtbewohner&gt;</code>",
+   "loesung": "let $staedte := doc(\"staedte.xml\")//Stadt[@laendercode=\"F\"]\nlet $anzahl := sum(for $s in $staedte return xs:integer($s/Einwohner/text()))\nreturn <stadtbewohner>{$anzahl}</stadtbewohner>",
+   "erklaerung": "Aggregation mit <code>sum()</code> wie in der Vorlesung (Folie 27). <b>Falle:</b> <code>sum($staedte/Einwohner)</code> ohne Umwandlung rechnet mit <code>xs:double</code> und gibt <code>9.771608E6</code> aus. Deshalb jeden Wert vorher mit <code>xs:integer(…)</code> umwandeln.",
+   "hinweise": [
+    "Wandle jeden Wert mit <code>xs:integer</code> um, bevor du summierst."
+   ],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-3",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Join: Stadt und Land",
+   "daten": "staedte.xml",
+   "aufgabe": "Gib alle Städte mit mehr als <u>2.000.000</u> Einwohnern zusammen mit dem Namen ihres Landes aus (<code>staedte.xml</code> + <code>laender.xml</code>), nach Stadtname sortiert:<pre>&lt;city name=\"Berlin\" country=\"Germany\"/&gt;\n...</pre>",
+   "loesung": "for $s in doc(\"staedte.xml\")//Stadt\nlet $land := doc(\"laender.xml\")//Land[@id = $s/@laendercode]\nwhere xs:integer($s/Einwohner) > 2000000\norder by $s/Name\nreturn <city name=\"{$s/Name}\" country=\"{$land/Name}\"/>",
+   "erklaerung": "Ein Join über zwei Dokumente: Im <code>let</code> wird das passende Land über die ID gesucht (Vorlesung Folie 28).",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-4",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Bücher pro Verlag (Gruppierung)",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Gib für jeden Verlag (alphabetisch) die Anzahl seiner Bücher aus:<pre>&lt;verlage&gt;\n  &lt;verlag name=\"Hanser\" anzahl=\"2\"/&gt;\n  ...\n&lt;/verlage&gt;</pre>",
+   "loesung": "<verlage>{\n  for $v in distinct-values(doc(\"bibliothek.xml\")//verlag)\n  order by $v\n  return <verlag name=\"{$v}\" anzahl=\"{count(doc(\"bibliothek.xml\")//buch[verlag = $v])}\"/>\n}</verlage>",
+   "erklaerung": "Klassisches Gruppierungsmuster: erst mit <code>distinct-values</code> die Gruppen bilden, dann pro Gruppe die passenden Elemente noch einmal suchen und zählen.",
+   "hinweise": [
+    "Gruppen bilden: <code>distinct-values</code>",
+    "Pro Gruppe: <code>count(…//buch[verlag = $v])</code>"
+   ],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-5",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Quadratmeter pro Gebäude",
+   "daten": "hochschule.xml",
+   "aufgabe": "Gib für jedes Gebäude die Gesamtfläche aller Räume aus, <u>absteigend</u> nach Fläche sortiert:<pre>&lt;flaechen&gt;\n  &lt;gebaeude name=\"E-Bau\" qm=\"…\"/&gt;\n  ...\n&lt;/flaechen&gt;</pre>",
+   "loesung": "<flaechen>{\n  for $g in doc(\"hochschule.xml\")//gebaeude\n  let $qm := sum($g//raum/quadratmeter)\n  order by $qm descending\n  return <gebaeude name=\"{$g/bezeichnung}\" qm=\"{$qm}\"/>\n}</flaechen>",
+   "erklaerung": "<code>let</code> speichert die Summe, damit du sie in <code>order by</code> und <code>return</code> verwenden kannst.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-6",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Bücher mit Autorenliste",
+   "daten": "bibliothek.xml",
+   "aufgabe": "Gib alle Bücher nach Erscheinungsjahr sortiert aus (älteste zuerst). Die Autoren sollen mit <code>, </code> verbunden in einem Element stehen:<pre>&lt;buch jahr=\"1987\"&gt;\n  &lt;titel&gt;Datenbankhandbuch&lt;/titel&gt;\n  &lt;autoren&gt;Peter Lockemann, Joachim W. Schmidt&lt;/autoren&gt;\n&lt;/buch&gt;\n...</pre>",
+   "loesung": "for $b in doc(\"bibliothek.xml\")//buch\norder by xs:integer($b/erscheinungsjahr)\nreturn <buch jahr=\"{$b/erscheinungsjahr}\">\n  <titel>{$b/titel/text()}</titel>\n  <autoren>{string-join($b/autoren/autor, \", \")}</autoren>\n</buch>",
+   "erklaerung": "<code>string-join(sequenz, trenner)</code> verbindet mehrere Strings. Hinweis: <code>{$b/titel}</code> würde das ganze <code>&lt;titel&gt;</code>-Element einfügen. Hier geht das zufällig auch, weil das neue Element genauso heißt.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-7",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "if-then-else",
+   "daten": "flughaefen.xml",
+   "aufgabe": "Gib alle Flughäfen aus und kennzeichne sie als <code>gross</code> (mind. 3 Terminals) oder <code>klein</code>:<pre>&lt;flughafen code=\"FRA\" kategorie=\"gross\"/&gt;\n...</pre>",
+   "loesung": "for $f in doc(\"flughaefen.xml\")//flughafen\nreturn <flughafen code=\"{$f/@iata-code}\"\n                  kategorie=\"{if (xs:integer($f/terminals) >= 3) then 'gross' else 'klein'}\"/>",
+   "erklaerung": "In XQuery ist <code>if (…) then … else …</code> ein Ausdruck. Der <code>else</code>-Teil ist <b>Pflicht</b>.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-8",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Flüge mit Flughafennamen",
+   "daten": "flughaefen.xml",
+   "aufgabe": "Gib alle Flüge mit den <u>Namen</u> von Start- und Zielflughafen aus. Wenn ein Flughafen im Dokument fehlt, bleibt das Attribut leer:<pre>&lt;flug nr=\"LH123\" von=\"Frankfurt/Main\" nach=\"Orly\"/&gt;\n...</pre>",
+   "loesung": "let $d := doc(\"flughaefen.xml\")\nfor $fl in $d//flug\nreturn <flug nr=\"{$fl/@flugnummer}\"\n             von=\"{$d//flughafen[@iata-code = $fl/@von]/name}\"\n             nach=\"{$d//flughafen[@iata-code = $fl/@nach]/name}\"/>",
+   "erklaerung": "Join innerhalb eines Dokuments: <code>@von</code> enthält den IATA-Code, über den der Flughafen gesucht wird.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-9",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Eigene Funktion",
+   "daten": "laender.xml",
+   "aufgabe": "Schreibe eine Funktion <code>local:mio($n)</code>, die eine Einwohnerzahl in Millionen umrechnet (auf eine Nachkommastelle gerundet). Gib damit alle Länder mit mehr als 40 Mio. Einwohnern aus (in Dokumentreihenfolge):<pre>&lt;land name=\"France\" mio=\"58.3\"/&gt;\n...</pre>",
+   "loesung": "declare function local:mio($n as xs:integer) as xs:decimal {\n  round-half-to-even($n div 1000000, 1)\n};\nfor $l in doc(\"laender.xml\")//Land\nwhere xs:integer($l/Einwohner) > 40000000\nreturn <land name=\"{$l/Name}\" mio=\"{local:mio(xs:integer($l/Einwohner))}\"/>",
+   "erklaerung": "Funktionen deklarierst du mit <code>declare function local:name(…) { … };</code>. Achte auf das <b>Semikolon</b> am Ende und auf das Präfix <code>local:</code>.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "pflicht": [
+    "declare function local:mio"
+   ]
+  },
+  {
+   "id": "xq-10",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Länder mit vielen Städten",
+   "daten": "laender.xml",
+   "aufgabe": "Gib alle Länder aus, zu denen es in <code>staedte.xml</code> mindestens <u>40</u> Städte gibt, absteigend nach Anzahl sortiert:<pre>&lt;land name=\"Germany\" staedte=\"…\"/&gt;\n...</pre>",
+   "loesung": "for $l in doc(\"laender.xml\")//Land\nlet $n := count(doc(\"staedte.xml\")//Stadt[@laendercode = $l/@id])\nwhere $n >= 40\norder by $n descending\nreturn <land name=\"{$l/Name}\" staedte=\"{$n}\"/>",
+   "erklaerung": "Join + Aggregation + Filter auf dem Aggregat. Das entspricht in SQL <code>GROUP BY … HAVING</code>.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "xq-11",
+   "kapitel": "xquery",
+   "sprache": "xquery",
+   "titel": "Verschachtelte Ausgabe",
+   "daten": "hochschule.xml",
+   "aufgabe": "Gib für jedes Gebäude seine Geschosse mit der Anzahl der Räume aus:<pre>&lt;gebaeude name=\"M-Bau\"&gt;\n  &lt;geschoss nr=\"1\" raeume=\"3\"/&gt;\n  ...\n&lt;/gebaeude&gt;\n...</pre>",
+   "loesung": "for $g in doc(\"hochschule.xml\")//gebaeude\nreturn <gebaeude name=\"{$g/bezeichnung}\">{\n  for $s in $g/geschoss\n  return <geschoss nr=\"{$s/@stockwerk}\" raeume=\"{count($s/raum)}\"/>\n}</gebaeude>",
+   "erklaerung": "XQuery-Ausdrücke lassen sich schachteln. Die innere <code>for</code>-Schleife steht in <code>{ }</code> innerhalb des Elementkonstruktors.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "upd-1",
+   "kapitel": "update",
+   "sprache": "update",
+   "titel": "Land einfügen",
+   "daten": "laender.xml",
+   "aufgabe": "Füge in <code>laender.xml</code> <u>nach</u> dem Land mit der id <code>AL</code> ein neues Land ein:<pre>&lt;Land id=\"KF\"&gt;\n  &lt;Name&gt;Konfuzien&lt;/Name&gt;\n  &lt;Hauptstadt&gt;Konfusion City&lt;/Hauptstadt&gt;\n  &lt;Einwohner&gt;7&lt;/Einwohner&gt;\n&lt;/Land&gt;</pre>",
+   "loesung": "insert node <Land id=\"KF\">\n  <Name>Konfuzien</Name>\n  <Hauptstadt>Konfusion City</Hauptstadt>\n  <Einwohner>7</Einwohner>\n</Land> after doc(\"laender.xml\")//Land[@id=\"AL\"]",
+   "pruefung": "doc(\"laender.xml\")/Laender/Land[position() <= 3]",
+   "erklaerung": "Positionen beim Einfügen: <code>into</code>, <code>as first into</code>, <code>as last into</code>, <code>before</code>, <code>after</code>.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "upd-2",
+   "kapitel": "update",
+   "sprache": "update",
+   "titel": "Wert ändern",
+   "daten": "laender.xml",
+   "aufgabe": "Setze die Einwohnerzahl von <u>Andorra</u> (id <code>AND</code>) auf <code>80000</code>. Ändere nur den <b>Wert</b>, nicht das Element.",
+   "loesung": "replace value of node doc(\"laender.xml\")//Land[@id=\"AND\"]/Einwohner with 80000",
+   "pruefung": "doc(\"laender.xml\")//Land[@id=\"AND\"]",
+   "erklaerung": "<code>replace value of node</code> ändert nur den Inhalt. <code>replace node … with &lt;Einwohner&gt;…&lt;/Einwohner&gt;</code> würde das ganze Element ersetzen. Das Ergebnis ist hier gleich.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "upd-3",
+   "kapitel": "update",
+   "sprache": "update",
+   "titel": "Knoten löschen",
+   "daten": "laender.xml",
+   "aufgabe": "Lösche das Land <u>Vatican City</u> (id <code>V</code>) aus <code>laender.xml</code>.",
+   "loesung": "delete node doc(\"laender.xml\")//Land[@id=\"V\"]",
+   "pruefung": "count(doc(\"laender.xml\")//Land), doc(\"laender.xml\")//Land[@id=\"V\"]",
+   "erklaerung": "<code>delete node</code> bzw. <code>delete nodes</code> für mehrere.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "upd-4",
+   "kapitel": "update",
+   "sprache": "update",
+   "titel": "Attribut einfügen",
+   "daten": "laender.xml",
+   "aufgabe": "Füge dem Land <code>AL</code> das Attribut <code>established=\"1912\"</code> hinzu.",
+   "loesung": "insert node attribute established {\"1912\"} into doc(\"laender.xml\")//Land[@id=\"AL\"]",
+   "pruefung": "doc(\"laender.xml\")//Land[@id=\"AL\"]",
+   "erklaerung": "Attribute erzeugst du mit dem berechneten Konstruktor <code>attribute name {wert}</code> und fügst sie mit <code>into</code> ein.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "upd-5",
+   "kapitel": "update",
+   "sprache": "update",
+   "titel": "Umbenennen",
+   "daten": "laender.xml",
+   "aufgabe": "Benenne alle <code>Land</code>-Elemente in <code>Staat</code> um.",
+   "loesung": "for $l in doc(\"laender.xml\")//Land\nreturn rename node $l as \"Staat\"",
+   "pruefung": "distinct-values(doc(\"laender.xml\")/Laender/*/name()), count(doc(\"laender.xml\")//Staat)",
+   "erklaerung": "<code>rename node</code> benennt immer nur <b>einen</b> Knoten um, deshalb die <code>for</code>-Schleife.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "upd-6",
+   "kapitel": "update",
+   "sprache": "xquery",
+   "titel": "copy / modify / return",
+   "daten": null,
+   "aufgabe": "Verändere das folgende Element mit <code>copy/modify/return</code>, ohne ein Dokument zu verändern: <code>Title</code> löschen, stattdessen <code>&lt;Titel&gt;DB II&lt;/Titel&gt;</code> <u>vor</u> dem Dozenten einfügen, den Dozenten in <code>Andreas Schmidt</code> umbenennen und <code>&lt;SWS&gt;4&lt;/SWS&gt;</code> anhängen.<pre>&lt;Kurs&gt;\n  &lt;Title&gt;Datenbanken I&lt;/Title&gt;\n  &lt;Dozent&gt;Robert Senger&lt;/Dozent&gt;\n&lt;/Kurs&gt;</pre>",
+   "loesung": "copy $c := <Kurs>\n  <Title>Datenbanken I</Title>\n  <Dozent>Robert Senger</Dozent>\n</Kurs>\nmodify (\n  delete node $c/Title,\n  insert node <Titel>DB II</Titel> before $c/Dozent,\n  replace value of node $c/Dozent with 'Andreas Schmidt',\n  insert node <SWS>4</SWS> into $c\n)\nreturn $c",
+   "erklaerung": "Mit <code>copy … modify … return</code> veränderst du eine <b>Kopie</b>. Mehrere Update-Operationen trennst du im <code>modify</code> mit Kommas (Vorlesung Folie 35).",
+   "hinweise": [
+    "Mehrere Updates: <code>modify ( op1, op2, op3 )</code>"
+   ],
+   "quelle": "Übung"
+  },
+  {
+   "id": "ss14a-2",
+   "kapitel": "dtd",
+   "sprache": "dtd",
+   "titel": "DTD für Gebäudeliste",
+   "aufgabe": "Erstelle für dieses Dokument eine DTD:<pre>&lt;hochschule-karlsruhe>\n  &lt;gebaeude>\n    &lt;bezeichnung>M-Bau&lt;/bezeichnung>\n    &lt;adresse>Moltkestrasse 30&lt;/adresse>\n  &lt;/gebaeude>\n  &lt;gebaeude>\n    &lt;bezeichnung>I-Bau&lt;/bezeichnung>\n    &lt;adresse>Amalienstrasse 12&lt;/adresse>\n  &lt;/gebaeude>\n&lt;/hochschule-karlsruhe></pre>",
+   "positiv": [
+    "<hochschule-karlsruhe>\n  <gebaeude>\n    <bezeichnung>M-Bau</bezeichnung>\n    <adresse>Moltkestrasse 30</adresse>\n  </gebaeude>\n  <gebaeude>\n    <bezeichnung>I-Bau</bezeichnung>\n    <adresse>Amalienstrasse 12</adresse>\n  </gebaeude>\n</hochschule-karlsruhe>"
+   ],
+   "negativ": [
+    {
+     "grund": "Gebäude ohne Adresse",
+     "xml": "<hochschule-karlsruhe><gebaeude><bezeichnung>X</bezeichnung></gebaeude></hochschule-karlsruhe>"
+    },
+    {
+     "grund": "Adresse vor Bezeichnung",
+     "xml": "<hochschule-karlsruhe><gebaeude><adresse>a</adresse><bezeichnung>X</bezeichnung></gebaeude></hochschule-karlsruhe>"
+    },
+    {
+     "grund": "unbekanntes Element",
+     "xml": "<hochschule-karlsruhe><raum/></hochschule-karlsruhe>"
+    }
+   ],
+   "loesung": "<!ELEMENT hochschule-karlsruhe (gebaeude*)>\n<!ELEMENT gebaeude (bezeichnung, adresse)>\n<!ELEMENT bezeichnung (#PCDATA)>\n<!ELEMENT adresse (#PCDATA)>",
+   "erklaerung": "Jedes Element braucht genau eine <code>&lt;!ELEMENT …&gt;</code>-Deklaration. Bei Kindern bestimmt das Komma die Reihenfolge. <code>gebaeude*</code> oder <code>gebaeude+</code>: Beides ist hier vertretbar.",
+   "hinweise": [
+    "Sequenz: <code>(a, b)</code>, Text: <code>(#PCDATA)</code>",
+    "Wiederholung: <code>?</code> 0–1, <code>*</code> 0–n, <code>+</code> 1–n"
+   ],
+   "quelle": "SS14 Gruppe a, A2",
+   "vscode_daten": "dtd-gebaeude.xml"
+  },
+  {
+   "id": "ss14b-2",
+   "kapitel": "dtd",
+   "sprache": "dtd",
+   "titel": "DTD für Raumliste",
+   "aufgabe": "Erstelle für dieses Dokument eine DTD:<pre>&lt;raeume>\n  &lt;raum>\n    &lt;quadratmeter>24&lt;/quadratmeter>\n    &lt;typ>Buero&lt;/typ>\n    &lt;arbeitsplaetze>2&lt;/arbeitsplaetze>\n  &lt;/raum>\n  &lt;raum>\n    &lt;quadratmeter>44&lt;/quadratmeter>\n    &lt;typ>Buero&lt;/typ>\n    &lt;arbeitsplaetze>2&lt;/arbeitsplaetze>\n  &lt;/raum>\n&lt;/raeume></pre>",
+   "positiv": [
+    "<raeume>\n  <raum>\n    <quadratmeter>24</quadratmeter>\n    <typ>Buero</typ>\n    <arbeitsplaetze>2</arbeitsplaetze>\n  </raum>\n  <raum>\n    <quadratmeter>44</quadratmeter>\n    <typ>Buero</typ>\n    <arbeitsplaetze>2</arbeitsplaetze>\n  </raum>\n</raeume>",
+    "<raeume><raum><quadratmeter>22</quadratmeter><typ>Konferenzraum</typ><arbeitsplaetze/></raum></raeume>"
+   ],
+   "negativ": [
+    {
+     "grund": "Raum ohne Typ",
+     "xml": "<raeume><raum><quadratmeter>1</quadratmeter><arbeitsplaetze>2</arbeitsplaetze></raum></raeume>"
+    },
+    {
+     "grund": "Typ doppelt",
+     "xml": "<raeume><raum><quadratmeter>1</quadratmeter><typ>a</typ><typ>b</typ><arbeitsplaetze/></raum></raeume>"
+    }
+   ],
+   "loesung": "<!ELEMENT raeume (raum*)>\n<!ELEMENT raum (quadratmeter, typ, arbeitsplaetze)>\n<!ELEMENT quadratmeter (#PCDATA)>\n<!ELEMENT typ (#PCDATA)>\n<!ELEMENT arbeitsplaetze (#PCDATA)>",
+   "erklaerung": "<code>(#PCDATA)</code> erlaubt auch ein leeres Element wie <code>&lt;arbeitsplaetze/&gt;</code>. Das zweite Beispiel (Konferenzraum aus Anhang A) ist deshalb auch gültig.",
+   "hinweise": [],
+   "quelle": "SS14 Gruppe b, A2",
+   "vscode_daten": "dtd-raeume.xml"
+  },
+  {
+   "id": "ss14c-3",
+   "kapitel": "dtd",
+   "sprache": "dtd",
+   "titel": "DTD mit Attributen",
+   "aufgabe": "Erstelle für dieses Dokument (Ausgabe von Aufgabe 2) eine DTD:<pre>&lt;gebaeude-uebersicht>\n  &lt;gebaeude name=\"M-Bau\" stockwerke=\"3\"/>\n  &lt;gebaeude name=\"R-Bau\" stockwerke=\"2\"/>\n  &lt;gebaeude name=\"E-Bau\" stockwerke=\"3\"/>\n&lt;/gebaeude-uebersicht></pre>",
+   "positiv": [
+    "<gebaeude-uebersicht>\n  <gebaeude name=\"M-Bau\" stockwerke=\"3\"/>\n  <gebaeude name=\"R-Bau\" stockwerke=\"2\"/>\n  <gebaeude name=\"E-Bau\" stockwerke=\"3\"/>\n</gebaeude-uebersicht>"
+   ],
+   "negativ": [
+    {
+     "grund": "gebaeude mit Inhalt statt leer",
+     "xml": "<gebaeude-uebersicht><gebaeude name=\"X\" stockwerke=\"1\">Text</gebaeude></gebaeude-uebersicht>"
+    },
+    {
+     "grund": "unbekanntes Attribut",
+     "xml": "<gebaeude-uebersicht><gebaeude name=\"X\" stockwerke=\"1\" farbe=\"rot\"/></gebaeude-uebersicht>"
+    }
+   ],
+   "loesung": "<!ELEMENT gebaeude-uebersicht (gebaeude*)>\n<!ELEMENT gebaeude EMPTY>\n<!ATTLIST gebaeude\n    name       CDATA #REQUIRED\n    stockwerke CDATA #REQUIRED>",
+   "erklaerung": "Ein Element ohne Inhalt ist <code>EMPTY</code>. Attribute deklarierst du mit <code>&lt;!ATTLIST element name TYP VORGABE&gt;</code>. Für Zahlen gibt es in DTDs keinen Typ, deshalb <code>CDATA</code>. Das ist ein Unterschied zu XML-Schema!",
+   "hinweise": [
+    "Leeres Element: <code>EMPTY</code>",
+    "<code>&lt;!ATTLIST gebaeude name CDATA #REQUIRED …&gt;</code>"
+   ],
+   "quelle": "SS14 Gruppe c, A3",
+   "vscode_daten": "dtd-uebersicht.xml"
+  },
+  {
+   "id": "dtd-bib",
+   "kapitel": "dtd",
+   "sprache": "dtd",
+   "titel": "DTD für die Bibliothek",
+   "aufgabe": "Erstelle eine DTD für <code>bibliothek.xml</code> (siehe Daten). Jedes Buch hat genau einen Titel, Verlag und Erscheinungsjahr und <u>mindestens einen</u> Autor. Die Bibliothek hat ein Pflicht-Attribut <code>name</code>.",
+   "positiv": [
+    "<?xml version=\"1.0\"?>\n<!-- Anhang A aus ws13-test3 (a/b). Die ersten 4 Buecher sind original,\n     der Rest ist ergaenzte Uebungsdaten (fuer \"...\" im Original). -->\n<bibliothek name=\"HSKA\">\n  <buch>\n    <titel>Datenbanken und XML</titel>\n    <verlag>Hanser</verlag>\n    <erscheinungsjahr>2001</erscheinungsjahr>\n    <autoren>\n      <autor>Peter Tomczyk</autor>\n      <autor>Wassilios Kazakos</autor>\n      <autor>Andreas P. Schmidt</autor>\n    </autoren>\n  </buch>\n  <buch>\n    <titel>Grundkurs Programmieren in Java</titel>\n    <verlag>Hanser</verlag>\n    <erscheinungsjahr>2006</erscheinungsjahr>\n    <autoren>\n      <autor>Dietmar Ratz</autor>\n      <autor>Jan Wiesenberger</autor>\n      <autor>Detlef Seese</autor>\n      <autor>Jens Scheffler</autor>\n    </autoren>\n  </buch>\n  <buch>\n    <titel>Sieben Wochen, sieben Datenbanken</titel>\n    <verlag>O&apos;Reilly</verlag>\n    <erscheinungsjahr>2012</erscheinungsjahr>\n    <autoren>\n      <autor>Jim R. Wilson</autor>\n      <autor>Eric Redmond</autor>\n    </autoren>\n  </buch>\n  <buch>\n    <titel>Datenbanken - Konzepte und Sprachen</titel>\n    <verlag>mitp</verlag>\n    <erscheinungsjahr>2004</erscheinungsjahr>\n    <autoren>\n      <autor>Andreas Heuer</autor>\n      <autor>Gunter Saake</autor>\n      <autor>Kai-Uwe Sattler</autor>\n    </autoren>\n  </buch>\n  <!-- ab hier ergaenzt -->\n  <buch>\n    <titel>Datenbankhandbuch</titel>\n    <verlag>Springer</verlag>\n    <erscheinungsjahr>1987</erscheinungsjahr>\n    <autoren>\n      <autor>Peter Lockemann</autor>\n      <autor>Joachim W. Schmidt</autor>\n    </autoren>\n  </buch>\n  <buch>\n    <titel>XML und Datenbanken - Grundlagen</titel>\n    <verlag>Springer</verlag>\n    <erscheinungsjahr>1999</erscheinungsjahr>\n    <autoren>\n      <autor>Peter Lockemann</autor>\n      <autor>Andreas Heuer</autor>\n      <autor>Gunter Saake</autor>\n    </autoren>\n  </buch>\n  <buch>\n    <titel>XML in a Nutshell</titel>\n    <verlag>O&apos;Reilly</verlag>\n    <erscheinungsjahr>2004</erscheinungsjahr>\n    <autoren>\n      <autor>Elliotte Rusty Harold</autor>\n      <autor>W. Scott Means</autor>\n    </autoren>\n  </buch>\n  <buch>\n    <titel>Einfuehrung in XML</titel>\n    <verlag>dpunkt</verlag>\n    <erscheinungsjahr>1998</erscheinungsjahr>\n    <autoren>\n      <autor>Andreas P. Schmidt</autor>\n    </autoren>\n  </buch>\n</bibliothek>\n"
+   ],
+   "negativ": [
+    {
+     "grund": "Buch ohne Titel",
+     "xml": "<bibliothek name=\"x\"><buch><verlag>v</verlag><erscheinungsjahr>1</erscheinungsjahr><autoren><autor>a</autor></autoren></buch></bibliothek>"
+    },
+    {
+     "grund": "leere Autorenliste",
+     "xml": "<bibliothek name=\"x\"><buch><titel>t</titel><verlag>v</verlag><erscheinungsjahr>1</erscheinungsjahr><autoren/></buch></bibliothek>"
+    },
+    {
+     "grund": "Bibliothek ohne name-Attribut",
+     "xml": "<bibliothek><buch><titel>t</titel><verlag>v</verlag><erscheinungsjahr>1</erscheinungsjahr><autoren><autor>a</autor></autoren></buch></bibliothek>"
+    }
+   ],
+   "loesung": "<!ELEMENT bibliothek (buch*)>\n<!ATTLIST bibliothek name CDATA #REQUIRED>\n<!ELEMENT buch (titel, verlag, erscheinungsjahr, autoren)>\n<!ELEMENT titel (#PCDATA)>\n<!ELEMENT verlag (#PCDATA)>\n<!ELEMENT erscheinungsjahr (#PCDATA)>\n<!ELEMENT autoren (autor+)>\n<!ELEMENT autor (#PCDATA)>",
+   "erklaerung": "„Mindestens einer“ heißt <code>+</code>. <code>#REQUIRED</code> macht das Attribut zur Pflicht, <code>#IMPLIED</code> wäre optional.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "dtd-zoo",
+   "kapitel": "dtd",
+   "sprache": "dtd",
+   "titel": "DTD mit Alternative und Mixed Content",
+   "aufgabe": "Erstelle eine DTD für <code>zoo.xml</code>. Ein Tier lebt <u>entweder</u> in einem Gehege <u>oder</u> in einem Aquarium und hat <u>mindestens einen</u> Pfleger. Ein Pfleger enthält seinen Namen als Text und darf ein <code>Frei</code>-Element enthalten (gemischter Inhalt). <code>art</code> ist Pflicht, <code>gewicht</code> optional.",
+   "positiv": [
+    "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!-- Beispieldokument aus der Vorlesung (v32 XPath/XQuery, Folie 4) -->\n<Zoo>\n  <Tier art=\"Elefant\" gewicht=\"500\">\n    <Gehege>\n      <Ort>Eingang</Ort>\n    </Gehege>\n    <Pfleger>Sabine Sonnenschein</Pfleger>\n    <Pfleger>Susi Sorglos<Frei tag=\"Do\"/></Pfleger>\n  </Tier>\n  <Tier art=\"Giraffe\" gewicht=\"250\">\n    <Gehege>\n      <Ort>Zentralpark</Ort>\n    </Gehege>\n    <Pfleger>Sarah Sonderbar</Pfleger>\n  </Tier>\n  <Tier art=\"Delphin\" gewicht=\"80\">\n    <Aquarium>\n      <Ort>Aquahouse</Ort>\n    </Aquarium>\n    <Pfleger>Sascha Sportlich<Frei tag=\"Mo\"/></Pfleger>\n  </Tier>\n</Zoo>\n"
+   ],
+   "negativ": [
+    {
+     "grund": "Tier mit Gehege UND Aquarium",
+     "xml": "<Zoo><Tier art=\"x\"><Gehege><Ort>a</Ort></Gehege><Aquarium><Ort>b</Ort></Aquarium><Pfleger>p</Pfleger></Tier></Zoo>"
+    },
+    {
+     "grund": "Tier ohne Pfleger",
+     "xml": "<Zoo><Tier art=\"x\"><Gehege><Ort>a</Ort></Gehege></Tier></Zoo>"
+    },
+    {
+     "grund": "Tier ohne art",
+     "xml": "<Zoo><Tier><Gehege><Ort>a</Ort></Gehege><Pfleger>p</Pfleger></Tier></Zoo>"
+    },
+    {
+     "grund": "Frei ohne tag",
+     "xml": "<Zoo><Tier art=\"x\"><Gehege><Ort>a</Ort></Gehege><Pfleger>p<Frei/></Pfleger></Tier></Zoo>"
+    }
+   ],
+   "loesung": "<!ELEMENT Zoo (Tier*)>\n<!ELEMENT Tier ((Gehege | Aquarium), Pfleger+)>\n<!ATTLIST Tier\n    art     CDATA #REQUIRED\n    gewicht CDATA #IMPLIED>\n<!ELEMENT Gehege (Ort)>\n<!ELEMENT Aquarium (Ort)>\n<!ELEMENT Ort (#PCDATA)>\n<!ELEMENT Pfleger (#PCDATA | Frei)*>\n<!ELEMENT Frei EMPTY>\n<!ATTLIST Frei tag CDATA #REQUIRED>",
+   "erklaerung": "Alternative mit <code>|</code>. Bei gemischtem Inhalt gilt immer: <code>(#PCDATA | a | b)*</code>. <code>#PCDATA</code> steht zuerst, die Teile sind nur mit <code>|</code> verbunden, und am Ende steht <code>*</code>.",
+   "hinweise": [
+    "Mixed Content: <code>(#PCDATA | Frei)*</code>",
+    "Für <code>tag</code> ginge auch eine Aufzählung: <code>(Mo|Di|Mi|Do|Fr|Sa|So)</code>"
+   ],
+   "quelle": "Übung"
+  },
+  {
+   "id": "dtd-idref",
+   "kapitel": "dtd",
+   "sprache": "dtd",
+   "titel": "ID / IDREF",
+   "aufgabe": "Erstelle eine DTD, in der <code>doz_id</code> eine eindeutige <b>ID</b> ist und <code>verantwortlicher</code> auf einen existierenden Dozenten <b>verweisen</b> muss (Vorlesung Folie 20):<pre>&lt;module>\n  &lt;dozent doz_id=\"R_S\">R. Senger&lt;/dozent>\n  &lt;dozent doz_id=\"A_S\">A. Schmidt&lt;/dozent>\n  &lt;modul verantwortlicher=\"R_S\">Datenbanken u. Informationssysteme I&lt;/modul>\n  &lt;modul verantwortlicher=\"A_S\">Datenbanken u. Informationssysteme II&lt;/modul>\n&lt;/module></pre>",
+   "positiv": [
+    "<module>\n  <dozent doz_id=\"R_S\">R. Senger</dozent>\n  <dozent doz_id=\"A_S\">A. Schmidt</dozent>\n  <modul verantwortlicher=\"R_S\">Datenbanken u. Informationssysteme I</modul>\n  <modul verantwortlicher=\"A_S\">Datenbanken u. Informationssysteme II</modul>\n</module>"
+   ],
+   "negativ": [
+    {
+     "grund": "Verweis auf nicht existierende ID S_R",
+     "xml": "<module><dozent doz_id=\"R_S\">R</dozent><modul verantwortlicher=\"S_R\">Marketing</modul></module>"
+    },
+    {
+     "grund": "doppelte ID",
+     "xml": "<module><dozent doz_id=\"R_S\">R</dozent><dozent doz_id=\"R_S\">X</dozent></module>"
+    }
+   ],
+   "loesung": "<!ELEMENT module (dozent*, modul*)>\n<!ELEMENT dozent (#PCDATA)>\n<!ATTLIST dozent doz_id ID #REQUIRED>\n<!ELEMENT modul (#PCDATA)>\n<!ATTLIST modul verantwortlicher IDREF #REQUIRED>",
+   "erklaerung": "<code>ID</code>-Werte müssen im ganzen Dokument eindeutig sein und mit einem Buchstaben beginnen. <code>IDREF</code> muss auf eine vorhandene ID zeigen, <code>IDREFS</code> auf mehrere (durch Leerzeichen getrennt).",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "dtd-enum",
+   "kapitel": "dtd",
+   "sprache": "dtd",
+   "titel": "Aufzählung und #FIXED",
+   "aufgabe": "Erstelle eine DTD für Vorlesungstermine. <code>tag</code> darf nur <code>Mo</code> bis <code>Fr</code> sein, <code>raum</code> ist optional, und <code>hochschule</code> hat den festen Wert <code>HKA</code>:<pre>&lt;termine&gt;\n  &lt;termin tag=\"Mo\" raum=\"E-201\" hochschule=\"HKA\"&gt;DB2&lt;/termin&gt;\n  &lt;termin tag=\"Do\"&gt;Mathe&lt;/termin&gt;\n&lt;/termine&gt;</pre>",
+   "positiv": [
+    "<termine><termin tag=\"Mo\" raum=\"E-201\" hochschule=\"HKA\">DB2</termin><termin tag=\"Do\">Mathe</termin></termine>"
+   ],
+   "negativ": [
+    {
+     "grund": "tag Sa nicht erlaubt",
+     "xml": "<termine><termin tag=\"Sa\">X</termin></termine>"
+    },
+    {
+     "grund": "hochschule mit anderem Wert",
+     "xml": "<termine><termin tag=\"Mo\" hochschule=\"KIT\">X</termin></termine>"
+    },
+    {
+     "grund": "tag fehlt",
+     "xml": "<termine><termin>X</termin></termine>"
+    }
+   ],
+   "loesung": "<!ELEMENT termine (termin*)>\n<!ELEMENT termin (#PCDATA)>\n<!ATTLIST termin\n    tag        (Mo|Di|Mi|Do|Fr) #REQUIRED\n    raum       CDATA            #IMPLIED\n    hochschule CDATA            #FIXED \"HKA\">",
+   "erklaerung": "Aufzählung: <code>(a|b|c)</code> als Typ. <code>#FIXED \"wert\"</code>: Das Attribut darf fehlen, aber wenn es da ist, muss es genau diesen Wert haben.",
+   "hinweise": [],
+   "quelle": "Übung"
+  },
+  {
+   "id": "ws13a-2",
+   "kapitel": "sqlx",
+   "sprache": "sqlx",
+   "titel": "Bücher als XML",
+   "aufgabe": "Erstelle ein SQLX-Statement, das aus der Tabelle <code>buch</code> folgende Ausgabe erzeugt (sortiert nach ISBN):<pre>&lt;buecher&gt;\n  &lt;buch isbn=\"13455522\"&gt;\n    &lt;title&gt;Datenbanken und XML&lt;/title&gt;\n  &lt;/buch&gt;\n  ...\n&lt;/buecher&gt;</pre>",
+   "loesung": "select XMLElement(\"buecher\",\n         XMLAgg(\n           XMLElement(\"buch\",\n             XMLAttributes(b.isbn as \"isbn\"),\n             XMLElement(\"title\", b.titel))\n           order by b.isbn))\nfrom buch b",
+   "erwartet": "<buecher>\n  <buch isbn=\"13455522\"><title>Datenbanken und XML</title></buch>\n  <buch isbn=\"24325662\"><title>Datenbanken - Konzepte und Sprachen</title></buch>\n  <buch isbn=\"33523662\"><title>Sieben Wochen, sieben Datenbanken</title></buch>\n  <buch isbn=\"463477333\"><title>Grundkurs Programmieren in Java</title></buch>\n</buecher>",
+   "erklaerung": "<code>XMLAgg</code> fasst die <code>buch</code>-Elemente aller Zeilen zu <b>einem</b> Wert zusammen. Ohne XMLAgg bekämst du eine Zeile pro Buch und jede hätte ihr eigenes <code>&lt;buecher&gt;</code>. Elementnamen in doppelten Anführungszeichen behalten die Kleinschreibung.",
+   "hinweise": [
+    "Bausteine: <code>XMLElement(\"name\", inhalt…)</code>, <code>XMLAttributes(spalte as \"name\")</code>, <code>XMLAgg(…)</code>"
+   ],
+   "quelle": "WS13 Gruppe a, A2",
+   "tabellen": "create table verlag (id number primary key, name varchar2(40) not null);\ncreate table buch (\n    isbn number primary key,\n    titel varchar2(80) not null,\n    verlag_fk number references verlag(id) on delete set null not null\n);\ncreate table autor (\n    id number primary key,\n    geburtsdatum date not null,\n    name varchar2(40) not null\n);\ncreate table buch_autor (buch_fk number references buch(isbn), autor_fk number references autor(id), position number);"
+  },
+  {
+   "id": "ws13b-3",
+   "kapitel": "sqlx",
+   "sprache": "sqlx",
+   "titel": "Autoren als XML",
+   "aufgabe": "Erstelle ein SQLX-Statement, das aus der Tabelle <code>autor</code> folgende Ausgabe erzeugt:<pre>&lt;autoren&gt;\n  &lt;autor&gt;Peter Tomczyk&lt;/autor&gt;\n  &lt;autor&gt;Andreas P. Schmidt&lt;/autor&gt;\n  ...\n&lt;/autoren&gt;</pre>",
+   "loesung": "select XMLElement(\"autoren\",\n         XMLAgg(XMLElement(\"autor\", a.name) order by a.id))\nfrom autor a",
+   "erwartet": "<autoren>\n  <autor>Peter Tomczyk</autor>\n  <autor>Wassilios Kazakos</autor>\n  <autor>Andreas P. Schmidt</autor>\n  ...\n</autoren>",
+   "erklaerung": "Das gleiche Muster wie bei den Büchern: Wurzelelement + XMLAgg über die Zeilen. Die Reihenfolge ist im Test nicht vorgegeben, die Musterlösung sortiert nach id.",
+   "hinweise": [],
+   "quelle": "WS13 Gruppe b, A3",
+   "tabellen": "create table verlag (id number primary key, name varchar2(40) not null);\ncreate table buch (\n    isbn number primary key,\n    titel varchar2(80) not null,\n    verlag_fk number references verlag(id) on delete set null not null\n);\ncreate table autor (\n    id number primary key,\n    geburtsdatum date not null,\n    name varchar2(40) not null\n);\ncreate table buch_autor (buch_fk number references buch(isbn), autor_fk number references autor(id), position number);",
+   "ungeordnet": false
+  },
+  {
+   "id": "sqlx-1",
+   "kapitel": "sqlx",
+   "sprache": "sqlx",
+   "titel": "XMLForest mit Join",
+   "aufgabe": "Gib für jedes Buch (eine Zeile pro Buch, sortiert nach Titel) aus:<pre>&lt;buch&gt;&lt;titel&gt;…&lt;/titel&gt;&lt;verlag&gt;Hanser&lt;/verlag&gt;&lt;/buch&gt;</pre>",
+   "loesung": "select XMLElement(\"buch\",\n         XMLForest(b.titel as \"titel\", v.name as \"verlag\"))\nfrom buch b join verlag v on b.verlag_fk = v.id\norder by b.titel",
+   "erwartet": "<buch><titel>Datenbanken - Konzepte und Sprachen</titel><verlag>mitp</verlag></buch>\n<buch><titel>Datenbanken und XML</titel><verlag>Hanser</verlag></buch>\n...",
+   "erklaerung": "<code>XMLForest</code> erzeugt aus mehreren Spalten jeweils ein Element. Das ist kürzer als mehrere XMLElement. Spalten mit NULL werden dabei weggelassen.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table verlag (id number primary key, name varchar2(40) not null);\ncreate table buch (\n    isbn number primary key,\n    titel varchar2(80) not null,\n    verlag_fk number references verlag(id) on delete set null not null\n);\ncreate table autor (\n    id number primary key,\n    geburtsdatum date not null,\n    name varchar2(40) not null\n);\ncreate table buch_autor (buch_fk number references buch(isbn), autor_fk number references autor(id), position number);"
+  },
+  {
+   "id": "sqlx-2",
+   "kapitel": "sqlx",
+   "sprache": "sqlx",
+   "titel": "Gruppieren mit XMLAgg",
+   "aufgabe": "Erzeuge pro Verlag ein Element mit allen Buchtiteln (Verlage alphabetisch, Titel alphabetisch):<pre>&lt;verlag name=\"Hanser\"&gt;\n  &lt;titel&gt;Datenbanken und XML&lt;/titel&gt;\n  &lt;titel&gt;Grundkurs Programmieren in Java&lt;/titel&gt;\n&lt;/verlag&gt;\n...</pre>",
+   "loesung": "select XMLElement(\"verlag\",\n         XMLAttributes(v.name as \"name\"),\n         XMLAgg(XMLElement(\"titel\", b.titel) order by b.titel))\nfrom verlag v join buch b on b.verlag_fk = v.id\ngroup by v.name\norder by v.name",
+   "erwartet": "<verlag name=\"Hanser\"><titel>Datenbanken und XML</titel><titel>Grundkurs Programmieren in Java</titel></verlag>\n<verlag name=\"O'Reilly\"><titel>Sieben Wochen, sieben Datenbanken</titel></verlag>\n<verlag name=\"mitp\"><titel>Datenbanken - Konzepte und Sprachen</titel></verlag>",
+   "erklaerung": "<code>XMLAgg</code> ist eine Aggregatfunktion wie <code>count</code> oder <code>sum</code>. Mit <code>group by</code> entsteht eine Zeile pro Gruppe. Alles außerhalb von XMLAgg muss in der group by-Klausel stehen.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table verlag (id number primary key, name varchar2(40) not null);\ncreate table buch (\n    isbn number primary key,\n    titel varchar2(80) not null,\n    verlag_fk number references verlag(id) on delete set null not null\n);\ncreate table autor (\n    id number primary key,\n    geburtsdatum date not null,\n    name varchar2(40) not null\n);\ncreate table buch_autor (buch_fk number references buch(isbn), autor_fk number references autor(id), position number);"
+  },
+  {
+   "id": "sqlx-3",
+   "kapitel": "sqlx",
+   "sprache": "sqlx",
+   "titel": "Alles in einem Dokument",
+   "aufgabe": "Wie sqlx-2, aber alles in <b>einem</b> Wurzelelement <code>&lt;verlage&gt;</code> (eine Ergebniszeile).",
+   "loesung": "select XMLElement(\"verlage\",\n         XMLAgg(\n           XMLElement(\"verlag\",\n             XMLAttributes(v.name as \"name\"),\n             (select XMLAgg(XMLElement(\"titel\", b.titel) order by b.titel)\n              from buch b where b.verlag_fk = v.id))\n           order by v.name))\nfrom verlag v",
+   "erwartet": "<verlage>\n  <verlag name=\"Hanser\"><titel>…</titel><titel>…</titel></verlag>\n  ...\n</verlage>",
+   "erklaerung": "Zwei Aggregationsebenen gehen nicht in einem einfachen group by. Die Lösung: eine <b>Unterabfrage</b> im XMLElement, die die Titel des aktuellen Verlags aggregiert. Die äußere XMLAgg sammelt dann die Verlage.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table verlag (id number primary key, name varchar2(40) not null);\ncreate table buch (\n    isbn number primary key,\n    titel varchar2(80) not null,\n    verlag_fk number references verlag(id) on delete set null not null\n);\ncreate table autor (\n    id number primary key,\n    geburtsdatum date not null,\n    name varchar2(40) not null\n);\ncreate table buch_autor (buch_fk number references buch(isbn), autor_fk number references autor(id), position number);"
+  },
+  {
+   "id": "sqlx-4",
+   "kapitel": "sqlx",
+   "sprache": "sqlx",
+   "titel": "Gebäudeübersicht relational",
+   "aufgabe": "Gleiche Aufgabe wie <i>ss14c-2</i>, diesmal aus den Tabellen: <pre>&lt;gebaeude-uebersicht&gt;\n  &lt;gebaeude name=\"E-Bau\" stockwerke=\"3\"/&gt;\n  ...\n&lt;/gebaeude-uebersicht&gt;</pre> (Gebäude alphabetisch)",
+   "loesung": "select XMLElement(\"gebaeude-uebersicht\",\n         XMLAgg(XMLElement(\"gebaeude\",\n                  XMLAttributes(g.bezeichnung as \"name\",\n                                (select count(*) from geschoss s where s.gebaeude_fk = g.id) as \"stockwerke\"))\n                order by g.bezeichnung))\nfrom gebaeude g",
+   "erwartet": "<gebaeude-uebersicht>\n  <gebaeude name=\"E-Bau\" stockwerke=\"3\"/>\n  <gebaeude name=\"I-Bau\" stockwerke=\"1\"/>\n  <gebaeude name=\"M-Bau\" stockwerke=\"3\"/>\n  <gebaeude name=\"R-Bau\" stockwerke=\"2\"/>\n</gebaeude-uebersicht>",
+   "erklaerung": "Eine skalare Unterabfrage mit <code>count(*)</code> liefert die Anzahl. Alternative: <code>join … group by</code> mit <code>count(s.id)</code> in einer inneren Abfrage.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table gebaeude (id number primary key, bezeichnung varchar2(10),\n                       strasse varchar2(40) not null, hausnummer number not null);\ncreate table geschoss (id number primary key, stockwerk number,\n                       gebaeude_fk number not null references gebaeude(id));\ncreate table raumtyp (id number primary key, bezeichnung varchar2(16) not null unique);\ncreate table raum (id number primary key, nummer number, quadratmeter number, arbeitsplaetze number,\n                   typ number not null references raumtyp(id),\n                   geschoss_fk number not null references geschoss(id));"
+  },
+  {
+   "id": "sqlx-5",
+   "kapitel": "sqlx",
+   "sprache": "sqlx",
+   "titel": "XMLConcat und XMLRoot",
+   "aufgabe": "Erzeuge ein XML-Dokument mit Prolog <code>&lt;?xml version=\"1.0\"?&gt;</code>, das alle Raumtypen (alphabetisch) enthält:<pre>&lt;?xml version=\"1.0\"?&gt;\n&lt;raumtypen&gt;\n  &lt;typ id=\"2\"&gt;Buero&lt;/typ&gt;\n  ...\n&lt;/raumtypen&gt;</pre>",
+   "loesung": "select XMLRoot(\n         XMLElement(\"raumtypen\",\n           XMLAgg(XMLElement(\"typ\", XMLAttributes(t.id as \"id\"), t.bezeichnung)\n                  order by t.bezeichnung)),\n         version '1.0')\nfrom raumtyp t",
+   "erwartet": "<?xml version=\"1.0\"?>\n<raumtypen>\n  <typ id=\"2\">Buero</typ>\n  ...\n</raumtypen>",
+   "erklaerung": "<code>XMLRoot(xml, version '1.0')</code> fügt den XML-Prolog hinzu. <code>XMLConcat(a, b)</code> hängt XML-Werte <i>einer Zeile</i> hintereinander. <code>XMLAgg</code> dagegen fasst Werte <i>über mehrere Zeilen</i> zusammen.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table gebaeude (id number primary key, bezeichnung varchar2(10),\n                       strasse varchar2(40) not null, hausnummer number not null);\ncreate table geschoss (id number primary key, stockwerk number,\n                       gebaeude_fk number not null references gebaeude(id));\ncreate table raumtyp (id number primary key, bezeichnung varchar2(16) not null unique);\ncreate table raum (id number primary key, nummer number, quadratmeter number, arbeitsplaetze number,\n                   typ number not null references raumtyp(id),\n                   geschoss_fk number not null references geschoss(id));"
+  },
+  {
+   "id": "ora-1",
+   "kapitel": "xmltype",
+   "sprache": "sqlx",
+   "titel": "extractValue",
+   "aufgabe": "Tabelle <code>flughafen_xml</code> (Anhang C, SS16): Gib die <u>Höhe</u> des Flughafens <u>FRA</u> aus.",
+   "loesung": "select extractValue(f.content, '/flughafen/position/@hoehe') as hoehe\nfrom flughafen_xml f\nwhere f.iata = 'FRA'",
+   "erwartet": "100",
+   "erklaerung": "<code>extractValue(xmltype, xpath)</code> liefert einen <b>skalaren</b> Wert (Text). <code>extract(…)</code> würde ein XML-Fragment liefern. Beide sind in neueren Oracle-Versionen veraltet, kommen aber in alten Klausuren vor. Moderne Alternative: <code>XMLCast(XMLQuery('/flughafen/position/@hoehe' passing f.content returning content) as number)</code>.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table flughafen_xml (\n    iata char(3) primary key,\n    content xmltype\n);  -- je Zeile ein <flughafen>-Element wie in flughaefen.xml"
+  },
+  {
+   "id": "ora-2",
+   "kapitel": "xmltype",
+   "sprache": "sqlx",
+   "titel": "existsNode / XMLExists",
+   "aufgabe": "Gib die IATA-Codes aller Flughäfen aus, die <u>mindestens 3</u> Terminals haben (sortiert).",
+   "loesung": "select f.iata\nfrom flughafen_xml f\nwhere XMLExists('/flughafen[terminals >= 3]' passing f.content)\norder by f.iata",
+   "erwartet": "CDG\nFRA\nJFK\nSYD",
+   "erklaerung": "<code>XMLExists(xpath passing xml)</code> ist wahr, wenn der Pfad etwas findet. Die ältere Variante lautet <code>existsNode(f.content, '/flughafen[terminals &gt;= 3]') = 1</code>.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table flughafen_xml (\n    iata char(3) primary key,\n    content xmltype\n);  -- je Zeile ein <flughafen>-Element wie in flughaefen.xml"
+  },
+  {
+   "id": "ora-3",
+   "kapitel": "xmltype",
+   "sprache": "sqlx",
+   "titel": "XMLTable",
+   "aufgabe": "Zerlege die XML-Spalte in relationale Spalten: <code>iata, name, stadt, terminals</code> für alle Flughäfen (sortiert nach iata).",
+   "loesung": "select f.iata, x.name, x.stadt, x.terminals\nfrom flughafen_xml f,\n     XMLTable('/flughafen' passing f.content\n              columns name      varchar2(40) path 'name',\n                      stadt     varchar2(40) path 'stadt',\n                      terminals number       path 'terminals') x\norder by f.iata",
+   "erwartet": "CDG | Charles de Gaulle | Paris | 3\nFRA | Frankfurt/Main | Frankfurt am Main | 3\n...",
+   "erklaerung": "<code>XMLTable</code> ist der Weg XML → relational, also die Gegenrichtung zu SQLX. Mit jedem <code>path</code> wird relativ zur Zeile ausgewertet.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table flughafen_xml (\n    iata char(3) primary key,\n    content xmltype\n);  -- je Zeile ein <flughafen>-Element wie in flughaefen.xml"
+  },
+  {
+   "id": "ora-4",
+   "kapitel": "xmltype",
+   "sprache": "sqlx",
+   "titel": "XMLQuery",
+   "aufgabe": "Gib für <u>FRA</u> alle <code>passagiere</code>-Elemente aus, die nach 2014 gezählt wurden, mit XQuery in Oracle.",
+   "loesung": "select XMLQuery('for $p in /flughafen/passagiere\n                  where $p/@jahr > 2014\n                  return $p'\n                passing f.content returning content)\nfrom flughafen_xml f\nwhere f.iata = 'FRA'",
+   "erwartet": "<passagiere jahr=\"2015\">61317404</passagiere>",
+   "erklaerung": "<code>XMLQuery('xquery' passing spalte returning content)</code> führt XQuery auf einer XMLType-Spalte aus. Der übergebene Wert ist dabei der Kontextknoten, deshalb beginnt der Pfad mit <code>/flughafen</code>.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table flughafen_xml (\n    iata char(3) primary key,\n    content xmltype\n);  -- je Zeile ein <flughafen>-Element wie in flughaefen.xml"
+  },
+  {
+   "id": "ora-5",
+   "kapitel": "xmltype",
+   "sprache": "sqlx",
+   "titel": "XMLType einfügen",
+   "aufgabe": "Füge den Flughafen <u>STR</u> (Stuttgart, 2 Terminals) in <code>flughafen_xml</code> ein. (Prüfen funktioniert hier nur mit laufendem Oracle. Die Änderung wird gespeichert.)",
+   "loesung": "insert into flughafen_xml values ('STR', XMLType(\n  '<flughafen iata-code=\"STR\">\n     <name>Stuttgart</name>\n     <stadt entfernung=\"13\">Stuttgart</stadt>\n     <terminals>2</terminals>\n     <position laenge=\"9.221944\" breite=\"48.689878\" hoehe=\"389\"/>\n   </flughafen>'))",
+   "erwartet": "OK (1 Zeile(n) betroffen)",
+   "erklaerung": "<code>XMLType('…')</code> wandelt einen String in den Datentyp XMLType um. Beim Einfügen wird geprüft, ob das XML wohlgeformt ist.",
+   "hinweise": [],
+   "quelle": "Übung",
+   "tabellen": "create table flughafen_xml (\n    iata char(3) primary key,\n    content xmltype\n);  -- je Zeile ein <flughafen>-Element wie in flughaefen.xml",
+   "nur_selbstkontrolle": true
+  }
+ ]
+}

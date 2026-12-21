@@ -1,0 +1,3 @@
+(: daten: bibliothek.xml :)
+(: Welche Buecher mit XML im Titel sind vor 2000 erschienen? (Ausgabe: Titel) - Tipp: contains(str1, str2) :)
+

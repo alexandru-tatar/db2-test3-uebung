@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Beispieldokument aus der Vorlesung (v32 XPath/XQuery, Folie 4) -->
+<Zoo>
+  <Tier art="Elefant" gewicht="500">
+    <Gehege>
+      <Ort>Eingang</Ort>
+    </Gehege>
+    <Pfleger>Sabine Sonnenschein</Pfleger>
+    <Pfleger>Susi Sorglos<Frei tag="Do"/></Pfleger>
+  </Tier>
+  <Tier art="Giraffe" gewicht="250">
+    <Gehege>
+      <Ort>Zentralpark</Ort>
+    </Gehege>
+    <Pfleger>Sarah Sonderbar</Pfleger>
+  </Tier>
+  <Tier art="Delphin" gewicht="80">
+    <Aquarium>
+      <Ort>Aquahouse</Ort>
+    </Aquarium>
+    <Pfleger>Sascha Sportlich<Frei tag="Mo"/></Pfleger>
+  </Tier>
+</Zoo>

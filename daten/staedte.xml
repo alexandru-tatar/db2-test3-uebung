@@ -1,0 +1,3898 @@
+<Staedte>
+  <Stadt laendercode="AL">
+    <Name>Tirana</Name>
+    <Einwohner>418495</Einwohner>
+  </Stadt>
+  <Stadt laendercode="AL">
+    <Name>Shkodër</Name>
+    <Einwohner>77075</Einwohner>
+  </Stadt>
+  <Stadt laendercode="AL">
+    <Name>Durrës</Name>
+    <Einwohner>113249</Einwohner>
+  </Stadt>
+  <Stadt laendercode="AL">
+    <Name>Vlorë</Name>
+    <Einwohner>79513</Einwohner>
+  </Stadt>
+  <Stadt laendercode="AL">
+    <Name>Elbasan</Name>
+    <Einwohner>78703</Einwohner>
+  </Stadt>
+  <Stadt laendercode="AL">
+    <Name>Korçë</Name>
+    <Einwohner>51152</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Kavala</Name>
+    <Einwohner>58790</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Athina</Name>
+    <Einwohner>664046</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Peiraias</Name>
+    <Einwohner>163688</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Peristeri</Name>
+    <Einwohner>139981</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Acharnes</Name>
+    <Einwohner>106943</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Patra</Name>
+    <Einwohner>213984</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Ioannina</Name>
+    <Einwohner>112486</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Thessaloniki</Name>
+    <Einwohner>325182</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Iraklio</Name>
+    <Einwohner>173993</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Chania</Name>
+    <Einwohner>108642</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Rhodes</Name>
+    <Einwohner>115490</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Lamia</Name>
+    <Einwohner>75315</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Chalkida</Name>
+    <Einwohner>102223</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Larissa</Name>
+    <Einwohner>162591</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Volos</Name>
+    <Einwohner>144449</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GR">
+    <Name>Karyes</Name>
+    <Einwohner>233</Einwohner>
+  </Stadt>
+  <Stadt laendercode="MK">
+    <Name>Skopje</Name>
+    <Einwohner>514967</Einwohner>
+  </Stadt>
+  <Stadt laendercode="MK">
+    <Name>Kumanovo</Name>
+    <Einwohner>107745</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SRB">
+    <Name>Beograd</Name>
+    <Einwohner>1639121</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SRB">
+    <Name>Novi Sad</Name>
+    <Einwohner>335701</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SRB">
+    <Name>Niš</Name>
+    <Einwohner>257867</Einwohner>
+  </Stadt>
+  <Stadt laendercode="MNE">
+    <Name>Podgorica</Name>
+    <Einwohner>150977</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KOS">
+    <Name>Prishtine</Name>
+    <Einwohner>198214</Einwohner>
+  </Stadt>
+  <Stadt laendercode="AND">
+    <Name>Andorra la Vella</Name>
+    <Einwohner>22256</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Paris</Name>
+    <Einwohner>2249975</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Boulogne-Billancourt</Name>
+    <Einwohner>116220</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Argenteuil</Name>
+    <Einwohner>104282</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Montreuil</Name>
+    <Einwohner>103068</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Saint-Denis</Name>
+    <Einwohner>111354</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Clermont-Ferrand</Name>
+    <Einwohner>140957</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Lyon</Name>
+    <Einwohner>491268</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Grenoble</Name>
+    <Einwohner>157424</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Saint-Étienne</Name>
+    <Einwohner>170049</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Villeurbanne</Name>
+    <Einwohner>145034</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Bordeaux</Name>
+    <Einwohner>239399</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Limoges</Name>
+    <Einwohner>137758</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Lille</Name>
+    <Einwohner>227533</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Amiens</Name>
+    <Einwohner>133327</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Calais</Name>
+    <Einwohner>75293</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Marseille</Name>
+    <Einwohner>850636</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Nice</Name>
+    <Einwohner>344064</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Toulon</Name>
+    <Einwohner>163974</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Aix-en-Provence</Name>
+    <Einwohner>140684</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Rennes</Name>
+    <Einwohner>208033</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Brest</Name>
+    <Einwohner>140547</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Orléans</Name>
+    <Einwohner>114185</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Tours</Name>
+    <Einwohner>134633</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Nantes</Name>
+    <Einwohner>287845</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Angers</Name>
+    <Einwohner>148803</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Le Mans</Name>
+    <Einwohner>143240</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Strasbourg</Name>
+    <Einwohner>272222</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Mulhouse</Name>
+    <Einwohner>110351</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Metz</Name>
+    <Einwohner>119962</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Nancy</Name>
+    <Einwohner>105382</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Reims</Name>
+    <Einwohner>180752</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Rouen</Name>
+    <Einwohner>111553</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Le Havre</Name>
+    <Einwohner>174156</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Caen</Name>
+    <Einwohner>108793</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Dijon</Name>
+    <Einwohner>151672</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Besançon</Name>
+    <Einwohner>115879</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Toulouse</Name>
+    <Einwohner>447340</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Montpellier</Name>
+    <Einwohner>264538</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Nîmes</Name>
+    <Einwohner>144940</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Perpignan</Name>
+    <Einwohner>118238</Einwohner>
+  </Stadt>
+  <Stadt laendercode="F">
+    <Name>Ajaccio</Name>
+    <Einwohner>66245</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Sevilla</Name>
+    <Einwohner>698042</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Almería</Name>
+    <Einwohner>189680</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Cádiz</Name>
+    <Einwohner>124014</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Córdoba</Name>
+    <Einwohner>328326</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Granada</Name>
+    <Einwohner>241003</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Huelva</Name>
+    <Einwohner>147808</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Málaga</Name>
+    <Einwohner>561435</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Jerez de la Frontera</Name>
+    <Einwohner>211784</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Jaén</Name>
+    <Einwohner>116469</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Algeciras</Name>
+    <Einwohner>117695</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Marbella</Name>
+    <Einwohner>135124</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Dos Hermanas</Name>
+    <Einwohner>128433</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Zaragoza</Name>
+    <Einwohner>678115</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Oviedo</Name>
+    <Einwohner>225005</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Gijón</Name>
+    <Einwohner>276969</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Palma de Mallorca</Name>
+    <Einwohner>402044</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Vitoria-Gasteiz</Name>
+    <Einwohner>240753</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Bilbao</Name>
+    <Einwohner>351356</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Barakaldo</Name>
+    <Einwohner>100064</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Donostia</Name>
+    <Einwohner>185512</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Santa Cruz de Tenerife</Name>
+    <Einwohner>204476</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>San Cristóbal de La Laguna</Name>
+    <Einwohner>152025</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Las Palmas de Gran Canaria</Name>
+    <Einwohner>381271</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Telde</Name>
+    <Einwohner>101080</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Santander</Name>
+    <Einwohner>178095</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Valladolid</Name>
+    <Einwohner>311682</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Burgos</Name>
+    <Einwohner>178864</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>León</Name>
+    <Einwohner>131411</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Salamanca</Name>
+    <Einwohner>151658</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Albacete</Name>
+    <Einwohner>171999</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Barcelona</Name>
+    <Einwohner>1611013</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Lleida</Name>
+    <Einwohner>137283</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Tarragona</Name>
+    <Einwohner>133223</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Reus</Name>
+    <Einwohner>106849</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Hospitalet de Llobregat</Name>
+    <Einwohner>256509</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Badalona</Name>
+    <Einwohner>219241</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Sabadell</Name>
+    <Einwohner>206949</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Terrassa</Name>
+    <Einwohner>214406</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Santa Coloma de Gramenet</Name>
+    <Einwohner>119391</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Mataró</Name>
+    <Einwohner>123367</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Badajoz</Name>
+    <Einwohner>151214</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>A Coruña</Name>
+    <Einwohner>245053</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Vigo</Name>
+    <Einwohner>295623</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Ourense</Name>
+    <Einwohner>107314</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Madrid</Name>
+    <Einwohner>3198645</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Móstoles</Name>
+    <Einwohner>203493</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Leganés</Name>
+    <Einwohner>185758</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Alcalá de Henares</Name>
+    <Einwohner>200505</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Fuenlabrada</Name>
+    <Einwohner>196986</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Getafe</Name>
+    <Einwohner>168642</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Alcorcón</Name>
+    <Einwohner>167217</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Torrejón de Ardoz</Name>
+    <Einwohner>123213</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Parla</Name>
+    <Einwohner>122045</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Alcobendas</Name>
+    <Einwohner>110351</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Murcia</Name>
+    <Einwohner>437667</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Cartagena</Name>
+    <Einwohner>215757</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Pamplona</Name>
+    <Einwohner>195943</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Logroño</Name>
+    <Einwohner>152698</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Valencia</Name>
+    <Einwohner>792054</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Alicante</Name>
+    <Einwohner>329325</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Elche</Name>
+    <Einwohner>227417</Einwohner>
+  </Stadt>
+  <Stadt laendercode="E">
+    <Name>Castellón de la Plana</Name>
+    <Einwohner>176298</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Praha</Name>
+    <Einwohner>1289556</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>České Budějovice</Name>
+    <Einwohner>95589</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Brno</Name>
+    <Einwohner>404820</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Karlovy Vary</Name>
+    <Einwohner>53310</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Jihlava</Name>
+    <Einwohner>51162</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Hradec Králové</Name>
+    <Einwohner>95594</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Liberec</Name>
+    <Einwohner>104973</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Ostrava</Name>
+    <Einwohner>311508</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Olomouc</Name>
+    <Einwohner>101954</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Pardubice</Name>
+    <Einwohner>90844</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Plzeň</Name>
+    <Einwohner>171346</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Ústí nad Labem</Name>
+    <Einwohner>98596</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CZ">
+    <Name>Zlín</Name>
+    <Einwohner>77137</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Bratislava</Name>
+    <Einwohner>411228</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Banská Bystrica</Name>
+    <Einwohner>80003</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Žilina</Name>
+    <Einwohner>81494</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Košice</Name>
+    <Einwohner>240433</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Prešov</Name>
+    <Einwohner>91782</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Nitra</Name>
+    <Einwohner>78916</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Trenčín</Name>
+    <Einwohner>55877</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SK">
+    <Name>Trnava</Name>
+    <Einwohner>66358</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Stuttgart</Name>
+    <Einwohner>585890</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Mannheim</Name>
+    <Einwohner>290117</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Karlsruhe</Name>
+    <Einwohner>289173</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Freiburg</Name>
+    <Einwohner>209628</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Heidelberg</Name>
+    <Einwohner>146751</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Heilbronn</Name>
+    <Einwohner>116059</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Pforzheim</Name>
+    <Einwohner>114411</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Ulm</Name>
+    <Einwohner>116761</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Reutlingen</Name>
+    <Einwohner>109799</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>München</Name>
+    <Einwohner>1348335</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Nürnberg</Name>
+    <Einwohner>486314</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Augsburg</Name>
+    <Einwohner>267767</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Würzburg</Name>
+    <Einwohner>124297</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Regensburg</Name>
+    <Einwohner>135403</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Ingolstadt</Name>
+    <Einwohner>124927</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Fürth</Name>
+    <Einwohner>115613</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Erlangen</Name>
+    <Einwohner>103719</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Berlin</Name>
+    <Einwohner>3292365</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Potsdam</Name>
+    <Einwohner>156021</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Cottbus</Name>
+    <Einwohner>99984</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Bremen</Name>
+    <Einwohner>542707</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Bremerhaven</Name>
+    <Einwohner>108156</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Hamburg</Name>
+    <Einwohner>1706696</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Wiesbaden</Name>
+    <Einwohner>269121</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Frankfurt am Main</Name>
+    <Einwohner>667925</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Kassel</Name>
+    <Einwohner>190765</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Darmstadt</Name>
+    <Einwohner>143499</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Offenbach am Main</Name>
+    <Einwohner>113443</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Schwerin</Name>
+    <Einwohner>91293</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Rostock</Name>
+    <Einwohner>200265</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Hannover</Name>
+    <Einwohner>506416</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Braunschweig</Name>
+    <Einwohner>242537</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Osnabrück</Name>
+    <Einwohner>153699</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Oldenburg</Name>
+    <Einwohner>157267</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Göttingen</Name>
+    <Einwohner>115843</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Wolfsburg</Name>
+    <Einwohner>119984</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Salzgitter</Name>
+    <Einwohner>98895</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Hildesheim</Name>
+    <Einwohner>99554</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Düsseldorf</Name>
+    <Einwohner>586291</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Köln</Name>
+    <Einwohner>1005775</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Essen</Name>
+    <Einwohner>566201</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Dortmund</Name>
+    <Einwohner>571143</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Duisburg</Name>
+    <Einwohner>488468</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Bochum</Name>
+    <Einwohner>362286</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Wuppertal</Name>
+    <Einwohner>342661</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Bielefeld</Name>
+    <Einwohner>326870</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Gelsenkirchen</Name>
+    <Einwohner>258766</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Bonn</Name>
+    <Einwohner>305765</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Mönchengladbach</Name>
+    <Einwohner>255188</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Münster</Name>
+    <Einwohner>289576</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Krefeld</Name>
+    <Einwohner>222247</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Aachen</Name>
+    <Einwohner>236420</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Oberhausen</Name>
+    <Einwohner>210216</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Hagen</Name>
+    <Einwohner>187944</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Hamm</Name>
+    <Einwohner>176037</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Herne</Name>
+    <Einwohner>155160</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Mülheim</Name>
+    <Einwohner>166865</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Solingen</Name>
+    <Einwohner>155265</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Leverkusen</Name>
+    <Einwohner>158984</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Neuss</Name>
+    <Einwohner>150568</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Paderborn</Name>
+    <Einwohner>142365</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Recklinghausen</Name>
+    <Einwohner>115958</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Remscheid</Name>
+    <Einwohner>110708</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Bottrop</Name>
+    <Einwohner>117311</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Siegen</Name>
+    <Einwohner>99187</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Moers</Name>
+    <Einwohner>104009</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Witten</Name>
+    <Einwohner>96382</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Bergisch Gladbach</Name>
+    <Einwohner>108878</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Mainz</Name>
+    <Einwohner>200344</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Ludwigshafen</Name>
+    <Einwohner>157584</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Koblenz</Name>
+    <Einwohner>107825</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Kaiserslautern</Name>
+    <Einwohner>96340</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Trier</Name>
+    <Einwohner>105671</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Saarbrücken</Name>
+    <Einwohner>175853</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Dresden</Name>
+    <Einwohner>512354</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Leipzig</Name>
+    <Einwohner>502979</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Chemnitz</Name>
+    <Einwohner>240253</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Zwickau</Name>
+    <Einwohner>93081</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Magdeburg</Name>
+    <Einwohner>228144</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Halle</Name>
+    <Einwohner>229153</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Kiel</Name>
+    <Einwohner>235782</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Lübeck</Name>
+    <Einwohner>210305</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Erfurt</Name>
+    <Einwohner>200868</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Gera</Name>
+    <Einwohner>96067</Einwohner>
+  </Stadt>
+  <Stadt laendercode="D">
+    <Name>Jena</Name>
+    <Einwohner>105739</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Pécs</Name>
+    <Einwohner>156049</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Kecskemét</Name>
+    <Einwohner>111411</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Békéscsaba</Name>
+    <Einwohner>62050</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Miskolc</Name>
+    <Einwohner>167754</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Szeged</Name>
+    <Einwohner>168048</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Székesfehérvár</Name>
+    <Einwohner>100570</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Győr</Name>
+    <Einwohner>129527</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Debrecen</Name>
+    <Einwohner>211320</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Eger</Name>
+    <Einwohner>56569</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Tatabánya</Name>
+    <Einwohner>67753</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Kaposvár</Name>
+    <Einwohner>66245</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Nyíregyháza</Name>
+    <Einwohner>119746</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Szolnok</Name>
+    <Einwohner>72953</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Szombathely</Name>
+    <Einwohner>78884</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Veszprém</Name>
+    <Einwohner>61721</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Zalaegerszeg</Name>
+    <Einwohner>59499</Einwohner>
+  </Stadt>
+  <Stadt laendercode="H">
+    <Name>Budapest</Name>
+    <Einwohner>1729040</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Novara</Name>
+    <Einwohner>101952</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Torino</Name>
+    <Einwohner>872367</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Aosta</Name>
+    <Einwohner>34102</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Bérgamo</Name>
+    <Einwohner>115349</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Bréscia</Name>
+    <Einwohner>189902</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Milano</Name>
+    <Einwohner>1242123</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Monza</Name>
+    <Einwohner>119856</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Bolzano</Name>
+    <Einwohner>102575</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Trento</Name>
+    <Einwohner>114198</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Pádova</Name>
+    <Einwohner>206192</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Verona</Name>
+    <Einwohner>252520</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Vicenza</Name>
+    <Einwohner>111500</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Venézia</Name>
+    <Einwohner>261362</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Trieste</Name>
+    <Einwohner>202123</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>La Spezia</Name>
+    <Einwohner>92659</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Génova</Name>
+    <Einwohner>586180</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Bologna</Name>
+    <Einwohner>371337</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Ferrara</Name>
+    <Einwohner>132545</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Forlí</Name>
+    <Einwohner>116434</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Módena</Name>
+    <Einwohner>179149</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Parma</Name>
+    <Einwohner>175895</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Piacenza</Name>
+    <Einwohner>100311</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Ravenna</Name>
+    <Einwohner>153740</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Reggio nell'Emilia</Name>
+    <Einwohner>162082</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Rímini</Name>
+    <Einwohner>139601</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Livorno</Name>
+    <Einwohner>157052</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Pisa</Name>
+    <Einwohner>85858</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Firenze</Name>
+    <Einwohner>358079</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Prato</Name>
+    <Einwohner>185456</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Perúgia</Name>
+    <Einwohner>162449</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Terni</Name>
+    <Einwohner>109193</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Ancona</Name>
+    <Einwohner>100497</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Roma</Name>
+    <Einwohner>2617175</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Latina</Name>
+    <Einwohner>117892</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Pescara</Name>
+    <Einwohner>117166</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>L'Aquila</Name>
+    <Einwohner>66964</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Campobasso</Name>
+    <Einwohner>48747</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Salerno</Name>
+    <Einwohner>132608</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Nápoli</Name>
+    <Einwohner>962003</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Torre del Greco</Name>
+    <Einwohner>85922</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Giugliano in Campania</Name>
+    <Einwohner>108793</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Bari</Name>
+    <Einwohner>315933</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Fóggia</Name>
+    <Einwohner>147036</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Lecce</Name>
+    <Einwohner>89916</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Andria</Name>
+    <Einwohner>100052</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Táranto</Name>
+    <Einwohner>200154</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Potenza</Name>
+    <Einwohner>66777</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Catanzaro</Name>
+    <Einwohner>89364</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Cosenza</Name>
+    <Einwohner>69484</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Réggio di Calabria</Name>
+    <Einwohner>180817</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Palermo</Name>
+    <Einwohner>657561</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Messina</Name>
+    <Einwohner>243262</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Catánia</Name>
+    <Einwohner>293902</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Siracusa</Name>
+    <Einwohner>118385</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Cágliari</Name>
+    <Einwohner>149883</Einwohner>
+  </Stadt>
+  <Stadt laendercode="I">
+    <Name>Sássari</Name>
+    <Einwohner>123782</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Basel</Name>
+    <Einwohner>167386</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Bern</Name>
+    <Einwohner>128848</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Biel</Name>
+    <Einwohner>53031</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Genève</Name>
+    <Einwohner>191557</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Luzern</Name>
+    <Einwohner>80501</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Sankt Gallen</Name>
+    <Einwohner>74581</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Lugano</Name>
+    <Einwohner>62792</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Lausanne</Name>
+    <Einwohner>132788</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Zürich</Name>
+    <Einwohner>384786</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CH">
+    <Name>Winterthur</Name>
+    <Einwohner>105676</Einwohner>
+  </Stadt>
+  <Stadt laendercode="FL">
+    <Name>Vaduz</Name>
+    <Einwohner>5207</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Eisenstadt</Name>
+    <Einwohner>13485</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Klagenfurt</Name>
+    <Einwohner>96531</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Villach</Name>
+    <Einwohner>59942</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Bregenz</Name>
+    <Einwohner>27831</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Dornbirn</Name>
+    <Einwohner>45922</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Wien</Name>
+    <Einwohner>1761738</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Linz</Name>
+    <Einwohner>193511</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Wels</Name>
+    <Einwohner>59239</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Innsbruck</Name>
+    <Einwohner>124386</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Lienz</Name>
+    <Einwohner>12046</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Graz</Name>
+    <Einwohner>269211</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>Salzburg</Name>
+    <Einwohner>146676</Einwohner>
+  </Stadt>
+  <Stadt laendercode="A">
+    <Name>St. Pölten</Name>
+    <Einwohner>52100</Einwohner>
+  </Stadt>
+  <Stadt laendercode="EW">
+    <Name>Tallinn</Name>
+    <Einwohner>399340</Einwohner>
+  </Stadt>
+  <Stadt laendercode="EW">
+    <Name>Tartu</Name>
+    <Einwohner>103284</Einwohner>
+  </Stadt>
+  <Stadt laendercode="LV">
+    <Name>Rīga</Name>
+    <Einwohner>696618</Einwohner>
+  </Stadt>
+  <Stadt laendercode="LT">
+    <Name>Vilnius</Name>
+    <Einwohner>538747</Einwohner>
+  </Stadt>
+  <Stadt laendercode="LT">
+    <Name>Kaunas</Name>
+    <Einwohner>307498</Einwohner>
+  </Stadt>
+  <Stadt laendercode="LT">
+    <Name>Klaipeda</Name>
+    <Einwohner>158891</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BY">
+    <Name>Brest</Name>
+    <Einwohner>309764</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BY">
+    <Name>Vitebsk</Name>
+    <Einwohner>347928</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BY">
+    <Name>Gomel</Name>
+    <Einwohner>482652</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BY">
+    <Name>Grodno</Name>
+    <Einwohner>327540</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BY">
+    <Name>Mogilev</Name>
+    <Einwohner>358279</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BY">
+    <Name>Bobruysk</Name>
+    <Einwohner>215092</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BY">
+    <Name>Minsk</Name>
+    <Einwohner>1836808</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Wrocław</Name>
+    <Einwohner>631377</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Legnica</Name>
+    <Einwohner>102708</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Wałbrzych</Name>
+    <Einwohner>119216</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Bydgoszcz</Name>
+    <Einwohner>362286</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Toruń</Name>
+    <Einwohner>204847</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Grudziadz</Name>
+    <Einwohner>98726</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Włocławek</Name>
+    <Einwohner>115982</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Lublin</Name>
+    <Einwohner>348120</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Zielona Góra</Name>
+    <Einwohner>119182</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Gorzów Wielkopolski</Name>
+    <Einwohner>124470</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Łódź</Name>
+    <Einwohner>722022</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Kraków</Name>
+    <Einwohner>759131</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Tarnów</Name>
+    <Einwohner>113188</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Warszawa</Name>
+    <Einwohner>1711324</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Płock</Name>
+    <Einwohner>124048</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Radom</Name>
+    <Einwohner>220062</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Opole</Name>
+    <Einwohner>122120</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Rzeszów</Name>
+    <Einwohner>180776</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Białystok</Name>
+    <Einwohner>294675</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Gdańsk</Name>
+    <Einwohner>460354</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Gdynia</Name>
+    <Einwohner>248574</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Katowice</Name>
+    <Einwohner>308269</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Jastrzebie Zdroj</Name>
+    <Einwohner>92465</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Sosnowiec</Name>
+    <Einwohner>214488</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Dąbrowa Górnicza</Name>
+    <Einwohner>125063</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Bytom</Name>
+    <Einwohner>175377</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Gliwice</Name>
+    <Einwohner>186347</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Zabrze</Name>
+    <Einwohner>179861</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Tychy</Name>
+    <Einwohner>129087</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Ruda Śląska</Name>
+    <Einwohner>142672</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Rybnik</Name>
+    <Einwohner>140863</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Chorzów</Name>
+    <Einwohner>111314</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Częstochowa</Name>
+    <Einwohner>235156</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Bielsko-Biała</Name>
+    <Einwohner>174291</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Kielce</Name>
+    <Einwohner>201363</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Olsztyn</Name>
+    <Einwohner>175482</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Elbląg</Name>
+    <Einwohner>123977</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Poznań</Name>
+    <Einwohner>552393</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Kalisz</Name>
+    <Einwohner>104867</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Szczecin</Name>
+    <Einwohner>409211</Einwohner>
+  </Stadt>
+  <Stadt laendercode="PL">
+    <Name>Koszalin</Name>
+    <Einwohner>109183</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Cherkasy</Name>
+    <Einwohner>286163</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Chernihiv</Name>
+    <Einwohner>296723</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Chernivtsi</Name>
+    <Einwohner>255929</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Dnipropetrovsk</Name>
+    <Einwohner>999577</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kryvyi Rih</Name>
+    <Einwohner>660203</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Dniprodzerzhynsk</Name>
+    <Einwohner>242646</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Nikopol</Name>
+    <Einwohner>120000</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Donetsk</Name>
+    <Einwohner>955041</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Mariupol</Name>
+    <Einwohner>464457</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Makiïvka</Name>
+    <Einwohner>356118</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Horlivka</Name>
+    <Einwohner>258879</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kramatorsk</Name>
+    <Einwohner>165469</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Ivano-Frankivsk</Name>
+    <Einwohner>224660</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kharkiv</Name>
+    <Einwohner>1441362</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kherson</Name>
+    <Einwohner>300666</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Khmelnytskyi</Name>
+    <Einwohner>263703</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Prypjat</Name>
+    <Einwohner>0</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kirovohrad</Name>
+    <Einwohner>234919</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Luhansk</Name>
+    <Einwohner>427187</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Lviv</Name>
+    <Einwohner>729842</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Mykolaïv</Name>
+    <Einwohner>497032</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Odesa</Name>
+    <Einwohner>1008162</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Poltava</Name>
+    <Einwohner>297589</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kremenchuk</Name>
+    <Einwohner>226434</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Rivne</Name>
+    <Einwohner>250174</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Sumy</Name>
+    <Einwohner>269663</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Ternopil</Name>
+    <Einwohner>217300</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Vinnytsia</Name>
+    <Einwohner>370814</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Lutsk</Name>
+    <Einwohner>213063</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Uzhhorod</Name>
+    <Einwohner>116556</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Zaporizhzhia</Name>
+    <Einwohner>772627</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Melitopol</Name>
+    <Einwohner>156885</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Zhytomyr</Name>
+    <Einwohner>271895</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Simferopol</Name>
+    <Einwohner>335582</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kerch</Name>
+    <Einwohner>145845</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Kyïv</Name>
+    <Einwohner>2814258</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Bila Tserkva</Name>
+    <Einwohner>210551</Einwohner>
+  </Stadt>
+  <Stadt laendercode="UA">
+    <Name>Sevastopol</Name>
+    <Einwohner>340559</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Petrozavodsk</Name>
+    <Einwohner>268946</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Syktyvkar</Name>
+    <Einwohner>235006</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ukhta</Name>
+    <Einwohner>99591</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Vorkuta</Name>
+    <Einwohner>70548</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Arkhangelsk</Name>
+    <Einwohner>350985</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Severodvinsk</Name>
+    <Einwohner>192353</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Vologda</Name>
+    <Einwohner>306487</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Cherepovets</Name>
+    <Einwohner>315738</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Murmansk</Name>
+    <Einwohner>302468</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kaliningrad</Name>
+    <Einwohner>441376</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Sankt Peterburg</Name>
+    <Einwohner>5028000</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Velikij Novgorod</Name>
+    <Einwohner>218717</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Pskov</Name>
+    <Einwohner>203279</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Bryansk</Name>
+    <Einwohner>410837</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Vladimir</Name>
+    <Einwohner>347930</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kovrov</Name>
+    <Einwohner>145214</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Murom</Name>
+    <Einwohner>116075</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ivanovo</Name>
+    <Einwohner>409075</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kaluga</Name>
+    <Einwohner>331351</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Obninsk</Name>
+    <Einwohner>104739</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kostroma</Name>
+    <Einwohner>271445</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Moskva</Name>
+    <Einwohner>11979529</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Podolsk</Name>
+    <Einwohner>187961</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Železnodorožnyj</Name>
+    <Einwohner>131257</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Krasnogorsk</Name>
+    <Einwohner>116896</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Lubercy</Name>
+    <Einwohner>172525</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kolomna</Name>
+    <Einwohner>144589</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Mytišči</Name>
+    <Einwohner>173160</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Elektrostal</Name>
+    <Einwohner>155196</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Serpuchov</Name>
+    <Einwohner>127041</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Balašicha</Name>
+    <Einwohner>215494</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Chimki</Name>
+    <Einwohner>207425</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Odincovo</Name>
+    <Einwohner>138930</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Orechovo-Zujevo</Name>
+    <Einwohner>120670</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Noginsk</Name>
+    <Einwohner>100072</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ščëlkovo</Name>
+    <Einwohner>110411</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Sergijev Posad</Name>
+    <Einwohner>111179</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Korolëv</Name>
+    <Einwohner>183402</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Žukovskij</Name>
+    <Einwohner>104736</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Puškino</Name>
+    <Einwohner>102874</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Orel</Name>
+    <Einwohner>318136</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ryazan</Name>
+    <Einwohner>527905</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Smolensk</Name>
+    <Einwohner>330970</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Tver</Name>
+    <Einwohner>408877</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Tula</Name>
+    <Einwohner>493813</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novomoskovsk</Name>
+    <Einwohner>131386</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Yaroslavl</Name>
+    <Einwohner>599169</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Rybinsk</Name>
+    <Einwohner>200771</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Yoshkar-Ola</Name>
+    <Einwohner>257015</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Saransk</Name>
+    <Einwohner>298287</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Cheboksary</Name>
+    <Einwohner>464940</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novočeboksarsk</Name>
+    <Einwohner>124097</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kirov</Name>
+    <Einwohner>483176</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nizhnii Novgorod</Name>
+    <Einwohner>1259921</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Dzeržinsk</Name>
+    <Einwohner>240742</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Arzamas</Name>
+    <Einwohner>106362</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Belgorod</Name>
+    <Einwohner>373528</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Staryj Oskol</Name>
+    <Einwohner>221085</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Voronezh</Name>
+    <Einwohner>1003638</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kursk</Name>
+    <Einwohner>428741</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Lipetsk</Name>
+    <Einwohner>509098</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Jelec</Name>
+    <Einwohner>108404</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Tambov</Name>
+    <Einwohner>281834</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Elista</Name>
+    <Einwohner>103749</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kazan</Name>
+    <Einwohner>1176187</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Naberezhnye Tchelny</Name>
+    <Einwohner>519025</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nižnekamsk</Name>
+    <Einwohner>234044</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Almetjevsk</Name>
+    <Einwohner>146393</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Astrakhan</Name>
+    <Einwohner>527345</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Volgograd</Name>
+    <Einwohner>1018790</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Volzhsky</Name>
+    <Einwohner>327356</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kamyšin</Name>
+    <Einwohner>119565</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Penza</Name>
+    <Einwohner>519900</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Samara</Name>
+    <Einwohner>1171598</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Tolyatti</Name>
+    <Einwohner>719149</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Syzran</Name>
+    <Einwohner>178750</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novokujbyševsk</Name>
+    <Einwohner>108438</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Saratov</Name>
+    <Einwohner>839755</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Balakovo</Name>
+    <Einwohner>199690</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ėngels</Name>
+    <Einwohner>202419</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ulyanovsk</Name>
+    <Einwohner>615306</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Dimitrovgrad</Name>
+    <Einwohner>122580</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Rostov-na-Donu</Name>
+    <Einwohner>1103733</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Batajsk</Name>
+    <Einwohner>111843</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Taganrog</Name>
+    <Einwohner>254783</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Šachty</Name>
+    <Einwohner>239987</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novočerkassk</Name>
+    <Einwohner>168746</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Volgodonsk</Name>
+    <Einwohner>170841</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novošachtinsk</Name>
+    <Einwohner>111075</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ufa</Name>
+    <Einwohner>1077719</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Sterlitamak</Name>
+    <Einwohner>275798</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Salavat</Name>
+    <Einwohner>156095</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Oktjabrskij</Name>
+    <Einwohner>109474</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Izhevsk</Name>
+    <Einwohner>632913</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Sarapul</Name>
+    <Einwohner>101381</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Orenburg</Name>
+    <Einwohner>556127</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Orsk</Name>
+    <Einwohner>239800</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Perm</Name>
+    <Einwohner>1013887</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Berezniki</Name>
+    <Einwohner>156466</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Majkop</Name>
+    <Einwohner>144249</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Makhachkala</Name>
+    <Einwohner>576194</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Derbent</Name>
+    <Einwohner>119200</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kaspijsk</Name>
+    <Einwohner>100129</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Chasavjurt</Name>
+    <Einwohner>131187</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nazran</Name>
+    <Einwohner>93335</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nalčik</Name>
+    <Einwohner>240203</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Čerkessk</Name>
+    <Einwohner>129069</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Vladikavkaz</Name>
+    <Einwohner>308285</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Grozny</Name>
+    <Einwohner>277414</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Krasnodar</Name>
+    <Einwohner>784048</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Sochi</Name>
+    <Einwohner>368011</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novorossiysk</Name>
+    <Einwohner>251013</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Armavir</Name>
+    <Einwohner>188832</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Stavropol</Name>
+    <Einwohner>412116</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Pyatigorsk</Name>
+    <Einwohner>142511</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nevinnomyssk</Name>
+    <Einwohner>118360</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kislovodsk</Name>
+    <Einwohner>128553</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Jessentuki</Name>
+    <Einwohner>100996</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Neftekamsk</Name>
+    <Einwohner>121733</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kurgan</Name>
+    <Einwohner>325565</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Yekaterinburg</Name>
+    <Einwohner>1396074</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nizhny Tagil</Name>
+    <Einwohner>358378</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kamensk-Uralskij</Name>
+    <Einwohner>174689</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Pervouralsk</Name>
+    <Einwohner>124528</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Chelyabinsk</Name>
+    <Einwohner>1156201</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Magnitogorsk</Name>
+    <Einwohner>411880</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Zlatoust</Name>
+    <Einwohner>174962</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Miass</Name>
+    <Einwohner>151751</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kopejsk</Name>
+    <Einwohner>137601</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Gorno Altaysk</Name>
+    <Einwohner>56933</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Barnaul</Name>
+    <Einwohner>629681</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Bijsk</Name>
+    <Einwohner>210115</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Rubcovsk</Name>
+    <Einwohner>147002</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kemerovo</Name>
+    <Einwohner>540095</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novokuznetsk</Name>
+    <Einwohner>549182</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Prokopjevsk</Name>
+    <Einwohner>210130</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novosibirsk</Name>
+    <Einwohner>1523801</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Omsk</Name>
+    <Einwohner>1160670</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Tomsk</Name>
+    <Einwohner>547989</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Seversk</Name>
+    <Einwohner>108590</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Tyumen</Name>
+    <Einwohner>634171</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ulan-Ude</Name>
+    <Einwohner>416079</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Kyzyl</Name>
+    <Einwohner>109918</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Abakan</Name>
+    <Einwohner>165214</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Krasnoyarsk</Name>
+    <Einwohner>1016385</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Norilsk</Name>
+    <Einwohner>175365</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ačinsk</Name>
+    <Einwohner>109155</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Irkutsk</Name>
+    <Einwohner>606137</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Angarsk</Name>
+    <Einwohner>233567</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Bratsk</Name>
+    <Einwohner>246319</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Chita</Name>
+    <Einwohner>331346</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Yakutsk</Name>
+    <Einwohner>286456</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Birobidzhan</Name>
+    <Einwohner>75413</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Anadyr</Name>
+    <Einwohner>13045</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Vladivostok</Name>
+    <Einwohner>600378</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nachodka</Name>
+    <Einwohner>159719</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Ussurijsk</Name>
+    <Einwohner>158004</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Khabarovsk</Name>
+    <Einwohner>593636</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Komsomolsk-na-Amure</Name>
+    <Einwohner>257891</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Blagoveščensk</Name>
+    <Einwohner>214390</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Petropavlovsk-Kamčatskij</Name>
+    <Einwohner>179780</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Magadan</Name>
+    <Einwohner>95982</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Okhotsk</Name>
+    <Einwohner>4215</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Južno-Sachalinsk</Name>
+    <Einwohner>181728</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Khanty Mansijsk</Name>
+    <Einwohner>80151</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Surgut</Name>
+    <Einwohner>325511</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nizhnevartovsk</Name>
+    <Einwohner>263228</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Neftejugansk</Name>
+    <Einwohner>122855</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Salekhard</Name>
+    <Einwohner>42544</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Nojabrsk</Name>
+    <Einwohner>110620</Einwohner>
+  </Stadt>
+  <Stadt laendercode="R">
+    <Name>Novyj Urengoj</Name>
+    <Einwohner>104107</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Bruxelles</Name>
+    <Einwohner>168576</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Schaerbeek</Name>
+    <Einwohner>130587</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Molenbeek-Saint-Jean</Name>
+    <Einwohner>94653</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Anderlecht</Name>
+    <Einwohner>113462</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Antwerpen</Name>
+    <Einwohner>507911</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Gent</Name>
+    <Einwohner>248813</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Charleroi</Name>
+    <Einwohner>203753</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Mons</Name>
+    <Einwohner>93941</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Liège</Name>
+    <Einwohner>195931</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Hasselt</Name>
+    <Einwohner>75579</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Arlon</Name>
+    <Einwohner>28759</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Namur</Name>
+    <Einwohner>110500</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Brugge</Name>
+    <Einwohner>117577</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Ostende</Name>
+    <Einwohner>69064</Einwohner>
+  </Stadt>
+  <Stadt laendercode="B">
+    <Name>Leuven</Name>
+    <Einwohner>97692</Einwohner>
+  </Stadt>
+  <Stadt laendercode="L">
+    <Name>Luxembourg</Name>
+    <Einwohner>99852</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Groningen</Name>
+    <Einwohner>198023</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Leeuwarden</Name>
+    <Einwohner>108145</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Enschede</Name>
+    <Einwohner>158494</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Zwolle</Name>
+    <Einwohner>123440</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Lelystad</Name>
+    <Einwohner>76252</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Almere</Name>
+    <Einwohner>196244</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Arnhem</Name>
+    <Einwohner>150989</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Nijmegen</Name>
+    <Einwohner>168810</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Apeldoorn</Name>
+    <Einwohner>157540</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Utrecht</Name>
+    <Einwohner>330081</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Amersfoort</Name>
+    <Einwohner>151270</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Amsterdam</Name>
+    <Einwohner>812895</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Haarlem</Name>
+    <Einwohner>155361</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Zaanstad</Name>
+    <Einwohner>151058</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Hilversum</Name>
+    <Einwohner>86738</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Den Haag</Name>
+    <Einwohner>509623</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Rotterdam</Name>
+    <Einwohner>619180</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Dordrecht</Name>
+    <Einwohner>118780</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Leiden</Name>
+    <Einwohner>121387</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>'s-Hertogenbosch</Name>
+    <Einwohner>143822</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Eindhoven</Name>
+    <Einwohner>221279</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Tilburg</Name>
+    <Einwohner>210283</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Breda</Name>
+    <Einwohner>180263</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Maastricht</Name>
+    <Einwohner>122243</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Heerlen</Name>
+    <Einwohner>88139</Einwohner>
+  </Stadt>
+  <Stadt laendercode="NL">
+    <Name>Sittard-Geleen</Name>
+    <Einwohner>93726</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SLO">
+    <Name>Ljubljana</Name>
+    <Einwohner>282994</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SLO">
+    <Name>Maribor</Name>
+    <Einwohner>111374</Einwohner>
+  </Stadt>
+  <Stadt laendercode="HR">
+    <Name>Zagreb</Name>
+    <Einwohner>686568</Einwohner>
+  </Stadt>
+  <Stadt laendercode="HR">
+    <Name>Split</Name>
+    <Einwohner>165893</Einwohner>
+  </Stadt>
+  <Stadt laendercode="HR">
+    <Name>Rijeka</Name>
+    <Einwohner>127498</Einwohner>
+  </Stadt>
+  <Stadt laendercode="HR">
+    <Name>Osijek</Name>
+    <Einwohner>83496</Einwohner>
+  </Stadt>
+  <Stadt laendercode="HR">
+    <Name>Zadar</Name>
+    <Einwohner>70674</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BIH">
+    <Name>Sarajevo</Name>
+    <Einwohner>291422</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BIH">
+    <Name>Tuzla</Name>
+    <Einwohner>120441</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BIH">
+    <Name>Zenica</Name>
+    <Einwohner>115134</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BIH">
+    <Name>Mostar</Name>
+    <Einwohner>113169</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BIH">
+    <Name>Banja Luka</Name>
+    <Einwohner>199191</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BIH">
+    <Name>Bijeljina</Name>
+    <Einwohner>114663</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BIH">
+    <Name>Brčko</Name>
+    <Einwohner>93028</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BG">
+    <Name>Sofia</Name>
+    <Einwohner>1270284</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BG">
+    <Name>Plovdiv</Name>
+    <Einwohner>331796</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BG">
+    <Name>Varna</Name>
+    <Einwohner>330486</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BG">
+    <Name>Burgas</Name>
+    <Einwohner>197301</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BG">
+    <Name>Ruse</Name>
+    <Einwohner>146609</Einwohner>
+  </Stadt>
+  <Stadt laendercode="BG">
+    <Name>Stara Zagora</Name>
+    <Einwohner>136363</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Arad</Name>
+    <Einwohner>159074</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Piteşti</Name>
+    <Einwohner>155383</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Bacău</Name>
+    <Einwohner>144307</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Oradea</Name>
+    <Einwohner>196367</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Botoşani</Name>
+    <Einwohner>106847</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Brăila</Name>
+    <Einwohner>180302</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Braşov</Name>
+    <Einwohner>253200</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Bucureşti</Name>
+    <Einwohner>1883425</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Buzău</Name>
+    <Einwohner>115494</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Cluj-Napoca</Name>
+    <Einwohner>324576</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Constanţa</Name>
+    <Einwohner>283872</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Craiova</Name>
+    <Einwohner>269506</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Galaţi</Name>
+    <Einwohner>249432</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Iaşi</Name>
+    <Einwohner>290422</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Baia Mare</Name>
+    <Einwohner>123738</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Drobeta-Turnu Severin</Name>
+    <Einwohner>92617</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Târgu Mureş</Name>
+    <Einwohner>134290</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Piatra-Neamţ</Name>
+    <Einwohner>85055</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Ploieşti</Name>
+    <Einwohner>209945</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Satu Mare</Name>
+    <Einwohner>102411</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Sibiu</Name>
+    <Einwohner>147245</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Suceava</Name>
+    <Einwohner>92121</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Timişoara</Name>
+    <Einwohner>319279</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RO">
+    <Name>Râmnicu Vâlcea</Name>
+    <Einwohner>98776</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Adana</Name>
+    <Einwohner>1636229</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Adiyaman</Name>
+    <Einwohner>217463</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Afyonkarahisar</Name>
+    <Einwohner>186991</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Agri</Name>
+    <Einwohner>107839</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Aksaray</Name>
+    <Einwohner>186599</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Amasya</Name>
+    <Einwohner>91874</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Ankara</Name>
+    <Einwohner>4630735</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Antalya</Name>
+    <Einwohner>1073794</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Aydin</Name>
+    <Einwohner>195951</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Balikesir</Name>
+    <Einwohner>267903</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Batman</Name>
+    <Einwohner>348963</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Bingol</Name>
+    <Einwohner>98424</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Bolu</Name>
+    <Einwohner>131264</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Bursa</Name>
+    <Einwohner>1734705</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>İnegöl</Name>
+    <Einwohner>177617</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Canakkale</Name>
+    <Einwohner>111137</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Corum</Name>
+    <Einwohner>231146</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Denizli</Name>
+    <Einwohner>525497</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Diyarbakir</Name>
+    <Einwohner>892713</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Edirne</Name>
+    <Einwohner>148474</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Elazig</Name>
+    <Einwohner>347857</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Erzincan</Name>
+    <Einwohner>96474</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Erzurum</Name>
+    <Einwohner>384399</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Eskisehir</Name>
+    <Einwohner>659924</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Gaziantep</Name>
+    <Einwohner>1438373</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Giresun</Name>
+    <Einwohner>100712</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Iskenderun</Name>
+    <Einwohner>184833</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Hatay</Name>
+    <Einwohner>216960</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Mersin</Name>
+    <Einwohner>876958</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Tarsus</Name>
+    <Einwohner>245671</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Isparta</Name>
+    <Einwohner>198385</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>İstanbul</Name>
+    <Einwohner>13710512</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>İzmir</Name>
+    <Einwohner>3401994</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Karaman</Name>
+    <Einwohner>141630</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kahramanmaraş</Name>
+    <Einwohner>443575</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kars</Name>
+    <Einwohner>78100</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kastamonu</Name>
+    <Einwohner>96217</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kayseri</Name>
+    <Einwohner>1004276</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kirikkale</Name>
+    <Einwohner>192473</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Lüleburgaz</Name>
+    <Einwohner>105279</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kirsehir</Name>
+    <Einwohner>114244</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kocaeli</Name>
+    <Einwohner>1527407</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Gebze</Name>
+    <Einwohner>290868</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Konya</Name>
+    <Einwohner>1107886</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kütahya</Name>
+    <Einwohner>224898</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Malatya</Name>
+    <Einwohner>426381</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Manisa</Name>
+    <Einwohner>309050</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Mardin</Name>
+    <Einwohner>86948</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kızıltepe</Name>
+    <Einwohner>147585</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Mus</Name>
+    <Einwohner>81764</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Nevsehir</Name>
+    <Einwohner>92068</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Nigde</Name>
+    <Einwohner>118186</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Ordu</Name>
+    <Einwohner>147913</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Rize</Name>
+    <Einwohner>104508</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Sakarya</Name>
+    <Einwohner>590498</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Samsun</Name>
+    <Einwohner>547778</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Şanlıurfa</Name>
+    <Einwohner>526247</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Siirt</Name>
+    <Einwohner>135350</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Sivas</Name>
+    <Einwohner>312587</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Tekirdag</Name>
+    <Einwohner>150112</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Çorlu</Name>
+    <Einwohner>235354</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Tokat</Name>
+    <Einwohner>132437</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Trabzon</Name>
+    <Einwohner>243735</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Usak</Name>
+    <Einwohner>187886</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Van</Name>
+    <Einwohner>370190</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Yozgat</Name>
+    <Einwohner>78328</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Zonguldak</Name>
+    <Einwohner>109080</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Karabük</Name>
+    <Einwohner>110537</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Iğdır</Name>
+    <Einwohner>82656</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Yalova</Name>
+    <Einwohner>102874</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Kilis</Name>
+    <Einwohner>85119</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Düzce</Name>
+    <Einwohner>135557</Einwohner>
+  </Stadt>
+  <Stadt laendercode="TR">
+    <Name>Osmaniye</Name>
+    <Einwohner>209255</Einwohner>
+  </Stadt>
+  <Stadt laendercode="DK">
+    <Name>Ålborg</Name>
+    <Einwohner>110495</Einwohner>
+  </Stadt>
+  <Stadt laendercode="DK">
+    <Name>Århus</Name>
+    <Einwohner>261570</Einwohner>
+  </Stadt>
+  <Stadt laendercode="DK">
+    <Name>Randers</Name>
+    <Einwohner>61664</Einwohner>
+  </Stadt>
+  <Stadt laendercode="DK">
+    <Name>Vejle</Name>
+    <Einwohner>53975</Einwohner>
+  </Stadt>
+  <Stadt laendercode="DK">
+    <Name>Odense</Name>
+    <Einwohner>173814</Einwohner>
+  </Stadt>
+  <Stadt laendercode="DK">
+    <Name>Esbjerg</Name>
+    <Einwohner>72060</Einwohner>
+  </Stadt>
+  <Stadt laendercode="DK">
+    <Name>Copenhagen</Name>
+    <Einwohner>580184</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IS">
+    <Name>Reykjavik</Name>
+    <Einwohner>120879</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IS">
+    <Name>Keflavik</Name>
+    <Einwohner>14821</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IS">
+    <Name>Hafnarfjordur</Name>
+    <Einwohner>27870</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IS">
+    <Name>Akureyri</Name>
+    <Einwohner>17195</Einwohner>
+  </Stadt>
+  <Stadt laendercode="FARX">
+    <Name>Tórshavn</Name>
+    <Einwohner>13130</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IRL">
+    <Name>Dublin</Name>
+    <Einwohner>525383</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IRL">
+    <Name>Cork</Name>
+    <Einwohner>118912</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IRL">
+    <Name>Galway</Name>
+    <Einwohner>75414</Einwohner>
+  </Stadt>
+  <Stadt laendercode="IRL">
+    <Name>Limerick</Name>
+    <Einwohner>56779</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Mariehamn</Name>
+    <Einwohner>10851</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Hämeenlinna</Name>
+    <Einwohner>67803</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Lahti</Name>
+    <Einwohner>103396</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Tampere</Name>
+    <Einwohner>220678</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Kuopio</Name>
+    <Einwohner>106475</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Lappeenranta</Name>
+    <Einwohner>72617</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Kouvola</Name>
+    <Einwohner>85306</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Rovaniemi</Name>
+    <Einwohner>61244</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Mikkeli</Name>
+    <Einwohner>54633</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Jyväskylä</Name>
+    <Einwohner>134862</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Joensuu</Name>
+    <Einwohner>74332</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Oulu</Name>
+    <Einwohner>194181</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Kajaani</Name>
+    <Einwohner>37304</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Pori</Name>
+    <Einwohner>83457</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Turku</Name>
+    <Einwohner>182154</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Helsinki</Name>
+    <Einwohner>614535</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Espoo</Name>
+    <Einwohner>261654</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Vaasa</Name>
+    <Einwohner>66415</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Seinäjoki</Name>
+    <Einwohner>62052</Einwohner>
+  </Stadt>
+  <Stadt laendercode="SF">
+    <Name>Kokkola</Name>
+    <Einwohner>47723</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Oslo</Name>
+    <Einwohner>623966</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Sandvika</Name>
+    <Einwohner>116677</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Moss</Name>
+    <Einwohner>24517</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Hamar</Name>
+    <Einwohner>15685</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Lillehammer</Name>
+    <Einwohner>22118</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Drammen</Name>
+    <Einwohner>65473</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Tonsberg</Name>
+    <Einwohner>8984</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Skien</Name>
+    <Einwohner>53015</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Arendal</Name>
+    <Einwohner>12174</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Kristiansand</Name>
+    <Einwohner>84476</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Stavanger</Name>
+    <Einwohner>129191</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Bergen</Name>
+    <Einwohner>267950</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Molde</Name>
+    <Einwohner>21448</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Trondheim</Name>
+    <Einwohner>179692</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Steinkjer</Name>
+    <Einwohner>20480</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Narvik</Name>
+    <Einwohner>18754</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Bodø</Name>
+    <Einwohner>34479</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Tromsø</Name>
+    <Einwohner>48109</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Hammerfest</Name>
+    <Einwohner>7089</Einwohner>
+  </Stadt>
+  <Stadt laendercode="N">
+    <Name>Vadsø</Name>
+    <Einwohner>5961</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Göteborg</Name>
+    <Einwohner>526089</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Vänersborg</Name>
+    <Einwohner>35804</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Mariestad</Name>
+    <Einwohner>24255</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Borås</Name>
+    <Einwohner>104867</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Karlskrona</Name>
+    <Einwohner>59007</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Gävle</Name>
+    <Einwohner>96170</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Visby</Name>
+    <Einwohner>20000</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Halmstad</Name>
+    <Einwohner>93231</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Ostersund</Name>
+    <Einwohner>56662</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Jönköping</Name>
+    <Einwohner>129478</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Kalmar</Name>
+    <Einwohner>54554</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Falun</Name>
+    <Einwohner>51900</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Malmö</Name>
+    <Einwohner>307758</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Helsingborg</Name>
+    <Einwohner>132011</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Kristianstad</Name>
+    <Einwohner>80507</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Lund</Name>
+    <Einwohner>112950</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Växjö</Name>
+    <Einwohner>84800</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Lulea</Name>
+    <Einwohner>66526</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Örebro</Name>
+    <Einwohner>138952</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Linköping</Name>
+    <Einwohner>148521</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Norrköping</Name>
+    <Einwohner>132124</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Nykoping</Name>
+    <Einwohner>64199</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Eskilstuna</Name>
+    <Einwohner>98765</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Stockholm</Name>
+    <Einwohner>881235</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Huddinge</Name>
+    <Einwohner>101010</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Uppsala</Name>
+    <Einwohner>202625</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Karlstad</Name>
+    <Einwohner>86929</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Umeå</Name>
+    <Einwohner>117294</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Härnösand</Name>
+    <Einwohner>27287</Einwohner>
+  </Stadt>
+  <Stadt laendercode="S">
+    <Name>Västerås</Name>
+    <Einwohner>140499</Einwohner>
+  </Stadt>
+  <Stadt laendercode="MC">
+    <Name>Monaco</Name>
+    <Einwohner>975</Einwohner>
+  </Stadt>
+  <Stadt laendercode="V">
+    <Name>Vatican City</Name>
+    <Einwohner>842</Einwohner>
+  </Stadt>
+  <Stadt laendercode="RSM">
+    <Name>San Marino</Name>
+    <Einwohner>4227</Einwohner>
+  </Stadt>
+  <Stadt laendercode="M">
+    <Name>Valletta</Name>
+    <Einwohner>5748</Einwohner>
+  </Stadt>
+  <Stadt laendercode="M">
+    <Name>Victoria</Name>
+    <Einwohner>6252</Einwohner>
+  </Stadt>
+  <Stadt laendercode="MD">
+    <Name>Chişinău</Name>
+    <Einwohner>663400</Einwohner>
+  </Stadt>
+  <Stadt laendercode="MD">
+    <Name>Tiraspol</Name>
+    <Einwohner>148917</Einwohner>
+  </Stadt>
+  <Stadt laendercode="MD">
+    <Name>Bălţi</Name>
+    <Einwohner>143300</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Aveiro</Name>
+    <Einwohner>53496</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Braga</Name>
+    <Einwohner>114003</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Coimbra</Name>
+    <Einwohner>118016</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Leiria</Name>
+    <Einwohner>50608</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Lisboa</Name>
+    <Einwohner>559248</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Amadora</Name>
+    <Einwohner>175136</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Barreiro</Name>
+    <Einwohner>79042</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Almada</Name>
+    <Einwohner>49578</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Oporto</Name>
+    <Einwohner>266790</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Vila Nova de Gaia</Name>
+    <Einwohner>72576</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Setúbal</Name>
+    <Einwohner>91108</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Ponta Delgada</Name>
+    <Einwohner>46102</Einwohner>
+  </Stadt>
+  <Stadt laendercode="P">
+    <Name>Funchal</Name>
+    <Einwohner>112362</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Newcastle upon Tyne</Name>
+    <Einwohner>268064</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Sunderland</Name>
+    <Einwohner>174286</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Gateshead</Name>
+    <Einwohner>120046</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Middlesbrough</Name>
+    <Einwohner>174700</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Manchester</Name>
+    <Einwohner>510746</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Wigan</Name>
+    <Einwohner>103608</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Stockport</Name>
+    <Einwohner>105878</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Bolton</Name>
+    <Einwohner>194189</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Salford</Name>
+    <Einwohner>103886</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Oldham</Name>
+    <Einwohner>96555</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Rochdale</Name>
+    <Einwohner>107926</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Warrington</Name>
+    <Einwohner>165456</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Blackpool</Name>
+    <Einwohner>147663</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Blackburn</Name>
+    <Einwohner>117963</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Liverpool</Name>
+    <Einwohner>552267</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Birkenhead</Name>
+    <Einwohner>142968</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>St Helens</Name>
+    <Einwohner>102885</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Preston</Name>
+    <Einwohner>97886</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Leeds</Name>
+    <Einwohner>474632</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Wakefield</Name>
+    <Einwohner>99251</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Bradford</Name>
+    <Einwohner>349561</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Huddersfield</Name>
+    <Einwohner>162949</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Sheffield</Name>
+    <Einwohner>518090</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Doncaster</Name>
+    <Einwohner>109805</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Rotherham</Name>
+    <Einwohner>109691</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>York</Name>
+    <Einwohner>152841</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Kingston upon Hull</Name>
+    <Einwohner>284321</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Nottingham</Name>
+    <Einwohner>289301</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Northampton</Name>
+    <Einwohner>215173</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Leicester</Name>
+    <Einwohner>443760</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Derby</Name>
+    <Einwohner>255394</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Lincoln</Name>
+    <Einwohner>100160</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Birmingham</Name>
+    <Einwohner>1085810</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Coventry</Name>
+    <Einwohner>325949</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Wolverhampton</Name>
+    <Einwohner>210319</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Solihull</Name>
+    <Einwohner>123187</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Stoke-on-Trent</Name>
+    <Einwohner>270726</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Worcester</Name>
+    <Einwohner>100153</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Sutton Coldfield</Name>
+    <Einwohner>109015</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Telford</Name>
+    <Einwohner>142723</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Cambridge</Name>
+    <Einwohner>145818</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Peterborough</Name>
+    <Einwohner>161707</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Ipswich</Name>
+    <Einwohner>144957</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Chelmsford</Name>
+    <Einwohner>110507</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Watford</Name>
+    <Einwohner>131982</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Southend-on-Sea</Name>
+    <Einwohner>175547</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Basildon</Name>
+    <Einwohner>107123</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Colchester</Name>
+    <Einwohner>119441</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Norwich</Name>
+    <Einwohner>186682</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Luton</Name>
+    <Einwohner>211228</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>London</Name>
+    <Einwohner>8250205</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Southampton</Name>
+    <Einwohner>253651</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Portsmouth</Name>
+    <Einwohner>238137</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Basingstoke</Name>
+    <Einwohner>107355</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Milton Keynes</Name>
+    <Einwohner>171750</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>High Wycombe</Name>
+    <Einwohner>120256</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Brighton and Hove</Name>
+    <Einwohner>229700</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Maidstone</Name>
+    <Einwohner>107627</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Oxford</Name>
+    <Einwohner>159994</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Reading</Name>
+    <Einwohner>218705</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Slough</Name>
+    <Einwohner>155298</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Eastbourne</Name>
+    <Einwohner>109185</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Gillingham</Name>
+    <Einwohner>104157</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Crawley</Name>
+    <Einwohner>106943</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Worthing</Name>
+    <Einwohner>109120</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Woking</Name>
+    <Einwohner>105367</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Bristol</Name>
+    <Einwohner>535907</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Plymouth</Name>
+    <Einwohner>234982</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Exeter</Name>
+    <Einwohner>113507</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Bournemouth</Name>
+    <Einwohner>187503</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Poole</Name>
+    <Einwohner>154718</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Cheltenham</Name>
+    <Einwohner>116447</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Gloucester</Name>
+    <Einwohner>136362</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Swindon</Name>
+    <Einwohner>182441</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Edinburgh</Name>
+    <Einwohner>459366</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Glasgow</Name>
+    <Einwohner>590507</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Aberdeen</Name>
+    <Einwohner>195021</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Dundee</Name>
+    <Einwohner>147285</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Kirkwall</Name>
+    <Einwohner>6330</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Lerwick</Name>
+    <Einwohner>6570</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Cardiff</Name>
+    <Einwohner>335145</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Swansea</Name>
+    <Einwohner>179485</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Newport</Name>
+    <Einwohner>128060</Einwohner>
+  </Stadt>
+  <Stadt laendercode="GB">
+    <Name>Belfast</Name>
+    <Einwohner>280561</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Almaty</Name>
+    <Einwohner>1507737</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Taldykurgan</Name>
+    <Einwohner>135217</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Koksetau</Name>
+    <Einwohner>140846</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Aqtobe</Name>
+    <Einwohner>377520</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Atyrau</Name>
+    <Einwohner>196494</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Oral</Name>
+    <Einwohner>227385</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Aktau</Name>
+    <Einwohner>181526</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Shymkent</Name>
+    <Einwohner>683273</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Pavlodar</Name>
+    <Einwohner>329901</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Ekibastuz</Name>
+    <Einwohner>130903</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Karaganda</Name>
+    <Einwohner>484596</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Temirtau</Name>
+    <Einwohner>175632</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Zhezkazgan</Name>
+    <Einwohner>84765</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Balkhash</Name>
+    <Einwohner>71203</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Kustanay</Name>
+    <Einwohner>221970</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Rudniy</Name>
+    <Einwohner>114170</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Kyzylorda</Name>
+    <Einwohner>213165</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Öskemen</Name>
+    <Einwohner>314014</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Semei</Name>
+    <Einwohner>312065</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Petropavlovsk</Name>
+    <Einwohner>207402</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Taraz</Name>
+    <Einwohner>351476</Einwohner>
+  </Stadt>
+  <Stadt laendercode="KAZ">
+    <Name>Astana</Name>
+    <Einwohner>814401</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CY">
+    <Name>Lefkosia</Name>
+    <Einwohner>55014</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CY">
+    <Name>Larnaka</Name>
+    <Einwohner>51468</Einwohner>
+  </Stadt>
+  <Stadt laendercode="CY">
+    <Name>Lemesos</Name>
+    <Einwohner>101000</Einwohner>
+  </Stadt>
+</Staedte>
